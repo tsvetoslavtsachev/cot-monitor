@@ -7,10 +7,10 @@
     "source_url": "https://publicreporting.cftc.gov/resource/gpe5-46if.json",
     "price_symbol": "ES=F",
     "price_label": "S&P 500",
-    "record_count": 1067,
+    "record_count": 1069,
     "history_first_date": "2006-06-13",
-    "history_last_date": "2026-11-17",
-    "lookback_weeks": 1067,
+    "history_last_date": "2026-12-01",
+    "lookback_weeks": 1069,
     "cot_source": "data-core"
   },
   "cot": [
@@ -16018,29 +16018,39 @@
       "tertiary_short": 977219.0,
       "tertiary_net": -787376.0,
       "report_family": "tff"
+    },
+    {
+      "date": "2026-11-24",
+      "market_name": "E-MINI S&P 500 - CHICAGO MERCANTILE EXCHANGE",
+      "open_interest": 2177354.0,
+      "primary_long": 209829.0,
+      "primary_short": 442266.0,
+      "primary_net": -232437.0,
+      "secondary_long": 1150142.0,
+      "secondary_short": 233592.0,
+      "secondary_net": 916550.0,
+      "tertiary_long": 198242.0,
+      "tertiary_short": 1040872.0,
+      "tertiary_net": -842630.0,
+      "report_family": "tff"
+    },
+    {
+      "date": "2026-12-01",
+      "market_name": "E-MINI S&P 500 - CHICAGO MERCANTILE EXCHANGE",
+      "open_interest": 2093279.0,
+      "primary_long": 181845.0,
+      "primary_short": 430205.0,
+      "primary_net": -248360.0,
+      "secondary_long": 1151873.0,
+      "secondary_short": 220517.0,
+      "secondary_net": 931356.0,
+      "tertiary_long": 162399.0,
+      "tertiary_short": 978498.0,
+      "tertiary_net": -816099.0,
+      "report_family": "tff"
     }
   ],
   "prices": [
-    {
-      "timestamp": 1480309200,
-      "close": 2200.75
-    },
-    {
-      "timestamp": 1480395600,
-      "close": 2203.75
-    },
-    {
-      "timestamp": 1480482000,
-      "close": 2198.75
-    },
-    {
-      "timestamp": 1480568400,
-      "close": 2192.0
-    },
-    {
-      "timestamp": 1480654800,
-      "close": 2192.0
-    },
     {
       "timestamp": 1480914000,
       "close": 2204.25
@@ -26088,6 +26098,26 @@
     {
       "timestamp": 1795789800,
       "close": 7308.25
+    },
+    {
+      "timestamp": 1796014800,
+      "close": 7351.0
+    },
+    {
+      "timestamp": 1796101200,
+      "close": 7415.25
+    },
+    {
+      "timestamp": 1796187600,
+      "close": 7414.75
+    },
+    {
+      "timestamp": 1796274000,
+      "close": 7415.5
+    },
+    {
+      "timestamp": 1796360400,
+      "close": 7305.0
     }
   ]
 }

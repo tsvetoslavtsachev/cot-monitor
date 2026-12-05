@@ -7,10 +7,10 @@
     "source_url": "https://publicreporting.cftc.gov/resource/gpe5-46if.json",
     "price_symbol": "6C=F",
     "price_label": "CAD/USD",
-    "record_count": 1067,
+    "record_count": 1069,
     "history_first_date": "2006-06-13",
-    "history_last_date": "2026-11-17",
-    "lookback_weeks": 1067,
+    "history_last_date": "2026-12-01",
+    "lookback_weeks": 1069,
     "cot_source": "data-core"
   },
   "cot": [
@@ -16018,29 +16018,39 @@
       "tertiary_short": 80173.0,
       "tertiary_net": 68703.0,
       "report_family": "tff"
+    },
+    {
+      "date": "2026-11-24",
+      "market_name": "CANADIAN DOLLAR - CHICAGO MERCANTILE EXCHANGE",
+      "open_interest": 395468.0,
+      "primary_long": 36362.0,
+      "primary_short": 108159.0,
+      "primary_net": -71797.0,
+      "secondary_long": 114837.0,
+      "secondary_short": 105846.0,
+      "secondary_net": 8991.0,
+      "tertiary_long": 149969.0,
+      "tertiary_short": 81864.0,
+      "tertiary_net": 68105.0,
+      "report_family": "tff"
+    },
+    {
+      "date": "2026-12-01",
+      "market_name": "CANADIAN DOLLAR - CHICAGO MERCANTILE EXCHANGE",
+      "open_interest": 353774.0,
+      "primary_long": 34581.0,
+      "primary_short": 98937.0,
+      "primary_net": -64356.0,
+      "secondary_long": 77773.0,
+      "secondary_short": 105892.0,
+      "secondary_net": -28119.0,
+      "tertiary_long": 161203.0,
+      "tertiary_short": 63324.0,
+      "tertiary_net": 97879.0,
+      "report_family": "tff"
     }
   ],
   "prices": [
-    {
-      "timestamp": 1480309200,
-      "close": 0.7454000115394592
-    },
-    {
-      "timestamp": 1480395600,
-      "close": 0.7455499768257141
-    },
-    {
-      "timestamp": 1480482000,
-      "close": 0.7450500130653381
-    },
-    {
-      "timestamp": 1480568400,
-      "close": 0.7506999969482422
-    },
-    {
-      "timestamp": 1480654800,
-      "close": 0.75204998254776
-    },
     {
       "timestamp": 1480914000,
       "close": 0.7538999915122986
@@ -26084,6 +26094,26 @@
     {
       "timestamp": 1795789800,
       "close": 0.7024499773979187
+    },
+    {
+      "timestamp": 1796014800,
+      "close": 0.7008500099182129
+    },
+    {
+      "timestamp": 1796101200,
+      "close": 0.700950026512146
+    },
+    {
+      "timestamp": 1796187600,
+      "close": 0.703000009059906
+    },
+    {
+      "timestamp": 1796274000,
+      "close": 0.7013999819755554
+    },
+    {
+      "timestamp": 1796360400,
+      "close": 0.7039499878883362
     }
   ]
 }

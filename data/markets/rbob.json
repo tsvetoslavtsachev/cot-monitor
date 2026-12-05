@@ -7,10 +7,10 @@
     "source_url": "https://publicreporting.cftc.gov/resource/kh3c-gbw2.json",
     "price_symbol": "RB=F",
     "price_label": "RBOB Futures",
-    "record_count": 1067,
+    "record_count": 1069,
     "history_first_date": "2006-06-13",
-    "history_last_date": "2026-11-17",
-    "lookback_weeks": 1067,
+    "history_last_date": "2026-12-01",
+    "lookback_weeks": 1069,
     "cot_source": "data-core"
   },
   "cot": [
@@ -16018,29 +16018,39 @@
       "tertiary_short": 43297.0,
       "tertiary_net": 36.0,
       "report_family": "disaggregated"
+    },
+    {
+      "date": "2026-11-24",
+      "market_name": "GASOLINE RBOB - NEW YORK MERCANTILE EXCHANGE",
+      "open_interest": 333132.0,
+      "primary_long": 86288.0,
+      "primary_short": 12472.0,
+      "primary_net": 73816.0,
+      "secondary_long": 80055.0,
+      "secondary_short": 153306.0,
+      "secondary_net": -73251.0,
+      "tertiary_long": 42939.0,
+      "tertiary_short": 42640.0,
+      "tertiary_net": 299.0,
+      "report_family": "disaggregated"
+    },
+    {
+      "date": "2026-12-01",
+      "market_name": "GASOLINE RBOB - NEW YORK MERCANTILE EXCHANGE",
+      "open_interest": 317175.0,
+      "primary_long": 86118.0,
+      "primary_short": 12711.0,
+      "primary_net": 73407.0,
+      "secondary_long": 70707.0,
+      "secondary_short": 145908.0,
+      "secondary_net": -75201.0,
+      "tertiary_long": 42908.0,
+      "tertiary_short": 41442.0,
+      "tertiary_net": 1466.0,
+      "report_family": "disaggregated"
     }
   ],
   "prices": [
-    {
-      "timestamp": 1480309200,
-      "close": 1.4127000570297241
-    },
-    {
-      "timestamp": 1480395600,
-      "close": 1.3770999908447266
-    },
-    {
-      "timestamp": 1480482000,
-      "close": 1.4908000230789185
-    },
-    {
-      "timestamp": 1480568400,
-      "close": 1.5470000505447388
-    },
-    {
-      "timestamp": 1480654800,
-      "close": 1.5591000318527222
-    },
     {
       "timestamp": 1480914000,
       "close": 1.5575000047683716
@@ -26088,6 +26098,26 @@
     {
       "timestamp": 1795789800,
       "close": 2.4439001083374023
+    },
+    {
+      "timestamp": 1796014800,
+      "close": 2.4342000484466553
+    },
+    {
+      "timestamp": 1796101200,
+      "close": 2.533799886703491
+    },
+    {
+      "timestamp": 1796187600,
+      "close": 2.574899911880493
+    },
+    {
+      "timestamp": 1796274000,
+      "close": 2.5127999782562256
+    },
+    {
+      "timestamp": 1796360400,
+      "close": 2.464400053024292
     }
   ]
 }

@@ -7,10 +7,10 @@
     "source_url": "https://publicreporting.cftc.gov/resource/gpe5-46if.json",
     "price_symbol": "TN=F",
     "price_label": "Ultra 10Y Note",
-    "record_count": 557,
+    "record_count": 559,
     "history_first_date": "2016-03-08",
-    "history_last_date": "2026-11-17",
-    "lookback_weeks": 557,
+    "history_last_date": "2026-12-01",
+    "lookback_weeks": 559,
     "cot_source": "data-core"
   },
   "cot": [
@@ -8368,29 +8368,39 @@
       "tertiary_short": 396266.0,
       "tertiary_net": -314741.0,
       "report_family": "tff"
+    },
+    {
+      "date": "2026-11-24",
+      "market_name": "ULTRA UST 10Y - CHICAGO BOARD OF TRADE",
+      "open_interest": 2698944.0,
+      "primary_long": 152398.0,
+      "primary_short": 497424.0,
+      "primary_net": -345026.0,
+      "secondary_long": 1259943.0,
+      "secondary_short": 507438.0,
+      "secondary_net": 752505.0,
+      "tertiary_long": 88399.0,
+      "tertiary_short": 398224.0,
+      "tertiary_net": -309825.0,
+      "report_family": "tff"
+    },
+    {
+      "date": "2026-12-01",
+      "market_name": "ULTRA UST 10Y - CHICAGO BOARD OF TRADE",
+      "open_interest": 2533342.0,
+      "primary_long": 130698.0,
+      "primary_short": 482637.0,
+      "primary_net": -351939.0,
+      "secondary_long": 1270159.0,
+      "secondary_short": 487234.0,
+      "secondary_net": 782925.0,
+      "tertiary_long": 87551.0,
+      "tertiary_short": 395822.0,
+      "tertiary_net": -308271.0,
+      "report_family": "tff"
     }
   ],
   "prices": [
-    {
-      "timestamp": 1480309200,
-      "close": 135.5625
-    },
-    {
-      "timestamp": 1480395600,
-      "close": 135.8125
-    },
-    {
-      "timestamp": 1480482000,
-      "close": 134.984375
-    },
-    {
-      "timestamp": 1480568400,
-      "close": 134.140625
-    },
-    {
-      "timestamp": 1480654800,
-      "close": 134.796875
-    },
     {
       "timestamp": 1480914000,
       "close": 134.828125
@@ -18434,6 +18444,26 @@
     {
       "timestamp": 1795789800,
       "close": 108.234375
+    },
+    {
+      "timestamp": 1796014800,
+      "close": 108.28125
+    },
+    {
+      "timestamp": 1796101200,
+      "close": 107.21875
+    },
+    {
+      "timestamp": 1796187600,
+      "close": 107.0625
+    },
+    {
+      "timestamp": 1796274000,
+      "close": 107.078125
+    },
+    {
+      "timestamp": 1796360400,
+      "close": 107.515625
     }
   ]
 }

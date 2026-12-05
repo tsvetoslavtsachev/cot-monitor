@@ -7,10 +7,10 @@
     "source_url": "https://publicreporting.cftc.gov/resource/kh3c-gbw2.json",
     "price_symbol": "PA=F",
     "price_label": "Palladium Futures",
-    "record_count": 1067,
+    "record_count": 1069,
     "history_first_date": "2006-06-13",
-    "history_last_date": "2026-11-17",
-    "lookback_weeks": 1067,
+    "history_last_date": "2026-12-01",
+    "lookback_weeks": 1069,
     "cot_source": "data-core"
   },
   "cot": [
@@ -16018,29 +16018,39 @@
       "tertiary_short": 1318.0,
       "tertiary_net": 9278.0,
       "report_family": "disaggregated"
+    },
+    {
+      "date": "2026-11-24",
+      "market_name": "PALLADIUM - NEW YORK MERCANTILE EXCHANGE",
+      "open_interest": 31524.0,
+      "primary_long": 5111.0,
+      "primary_short": 21625.0,
+      "primary_net": -16514.0,
+      "secondary_long": 3888.0,
+      "secondary_short": 1155.0,
+      "secondary_net": 2733.0,
+      "tertiary_long": 10913.0,
+      "tertiary_short": 1164.0,
+      "tertiary_net": 9749.0,
+      "report_family": "disaggregated"
+    },
+    {
+      "date": "2026-12-01",
+      "market_name": "PALLADIUM - NEW YORK MERCANTILE EXCHANGE",
+      "open_interest": 29620.0,
+      "primary_long": 4618.0,
+      "primary_short": 22106.0,
+      "primary_net": -17488.0,
+      "secondary_long": 3303.0,
+      "secondary_short": 827.0,
+      "secondary_net": 2476.0,
+      "tertiary_long": 10726.0,
+      "tertiary_short": 1028.0,
+      "tertiary_net": 9698.0,
+      "report_family": "disaggregated"
     }
   ],
   "prices": [
-    {
-      "timestamp": 1480309200,
-      "close": 755.7999877929688
-    },
-    {
-      "timestamp": 1480395600,
-      "close": 763.6500244140625
-    },
-    {
-      "timestamp": 1480482000,
-      "close": 771.6500244140625
-    },
-    {
-      "timestamp": 1480568400,
-      "close": 751.0
-    },
-    {
-      "timestamp": 1480654800,
-      "close": 744.7999877929688
-    },
     {
       "timestamp": 1480914000,
       "close": 745.9500122070312
@@ -26076,6 +26086,26 @@
     {
       "timestamp": 1795789800,
       "close": 878.7999877929688
+    },
+    {
+      "timestamp": 1796014800,
+      "close": 875.7999877929688
+    },
+    {
+      "timestamp": 1796101200,
+      "close": 882.7999877929688
+    },
+    {
+      "timestamp": 1796187600,
+      "close": 962.2000122070312
+    },
+    {
+      "timestamp": 1796274000,
+      "close": 942.5999755859375
+    },
+    {
+      "timestamp": 1796360400,
+      "close": 956.2999877929688
     }
   ]
 }

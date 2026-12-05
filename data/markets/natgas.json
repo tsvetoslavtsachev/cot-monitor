@@ -7,10 +7,10 @@
     "source_url": "https://publicreporting.cftc.gov/resource/kh3c-gbw2.json",
     "price_symbol": "NG=F",
     "price_label": "Natural Gas Futures",
-    "record_count": 1067,
+    "record_count": 1069,
     "history_first_date": "2006-06-13",
-    "history_last_date": "2026-11-17",
-    "lookback_weeks": 1067,
+    "history_last_date": "2026-12-01",
+    "lookback_weeks": 1069,
     "cot_source": "data-core"
   },
   "cot": [
@@ -16018,29 +16018,39 @@
       "tertiary_short": 23917.0,
       "tertiary_net": 244442.0,
       "report_family": "disaggregated"
+    },
+    {
+      "date": "2026-11-24",
+      "market_name": "NAT GAS NYME - NEW YORK MERCANTILE EXCHANGE",
+      "open_interest": 1586616.0,
+      "primary_long": 172105.0,
+      "primary_short": 412057.0,
+      "primary_net": -239952.0,
+      "secondary_long": 214332.0,
+      "secondary_short": 195824.0,
+      "secondary_net": 18508.0,
+      "tertiary_long": 259361.0,
+      "tertiary_short": 23874.0,
+      "tertiary_net": 235487.0,
+      "report_family": "disaggregated"
+    },
+    {
+      "date": "2026-12-01",
+      "market_name": "NAT GAS NYME - NEW YORK MERCANTILE EXCHANGE",
+      "open_interest": 1611497.0,
+      "primary_long": 170014.0,
+      "primary_short": 420589.0,
+      "primary_net": -250575.0,
+      "secondary_long": 222565.0,
+      "secondary_short": 201726.0,
+      "secondary_net": 20839.0,
+      "tertiary_long": 250154.0,
+      "tertiary_short": 23837.0,
+      "tertiary_net": 226317.0,
+      "report_family": "disaggregated"
     }
   ],
   "prices": [
-    {
-      "timestamp": 1480309200,
-      "close": 3.2320001125335693
-    },
-    {
-      "timestamp": 1480395600,
-      "close": 3.315000057220459
-    },
-    {
-      "timestamp": 1480482000,
-      "close": 3.3519999980926514
-    },
-    {
-      "timestamp": 1480568400,
-      "close": 3.505000114440918
-    },
-    {
-      "timestamp": 1480654800,
-      "close": 3.436000108718872
-    },
     {
       "timestamp": 1480914000,
       "close": 3.6540000438690186
@@ -26088,6 +26098,26 @@
     {
       "timestamp": 1795789800,
       "close": 3.490999937057495
+    },
+    {
+      "timestamp": 1796014800,
+      "close": 3.382999897003174
+    },
+    {
+      "timestamp": 1796101200,
+      "close": 3.484999895095825
+    },
+    {
+      "timestamp": 1796187600,
+      "close": 3.552000045776367
+    },
+    {
+      "timestamp": 1796274000,
+      "close": 3.6589999198913574
+    },
+    {
+      "timestamp": 1796360400,
+      "close": 3.5840001106262207
     }
   ]
 }

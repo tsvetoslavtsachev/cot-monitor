@@ -7,10 +7,10 @@
     "source_url": "https://publicreporting.cftc.gov/resource/kh3c-gbw2.json",
     "price_symbol": "CT=F",
     "price_label": "Cotton Futures",
-    "record_count": 1067,
+    "record_count": 1069,
     "history_first_date": "2006-06-13",
-    "history_last_date": "2026-11-17",
-    "lookback_weeks": 1067,
+    "history_last_date": "2026-12-01",
+    "lookback_weeks": 1069,
     "cot_source": "data-core"
   },
   "cot": [
@@ -16018,29 +16018,39 @@
       "tertiary_short": 20368.0,
       "tertiary_net": 48789.0,
       "report_family": "disaggregated"
+    },
+    {
+      "date": "2026-11-24",
+      "market_name": "COTTON NO. 2 - ICE FUTURES U.S.",
+      "open_interest": 393483.0,
+      "primary_long": 59901.0,
+      "primary_short": 13098.0,
+      "primary_net": 46803.0,
+      "secondary_long": 84799.0,
+      "secondary_short": 189962.0,
+      "secondary_net": -105163.0,
+      "tertiary_long": 66609.0,
+      "tertiary_short": 26947.0,
+      "tertiary_net": 39662.0,
+      "report_family": "disaggregated"
+    },
+    {
+      "date": "2026-12-01",
+      "market_name": "COTTON NO. 2 - ICE FUTURES U.S.",
+      "open_interest": 438044.0,
+      "primary_long": 68803.0,
+      "primary_short": 10972.0,
+      "primary_net": 57831.0,
+      "secondary_long": 91833.0,
+      "secondary_short": 206455.0,
+      "secondary_net": -114622.0,
+      "tertiary_long": 72089.0,
+      "tertiary_short": 31248.0,
+      "tertiary_net": 40841.0,
+      "report_family": "disaggregated"
     }
   ],
   "prices": [
-    {
-      "timestamp": 1480309200,
-      "close": 73.2699966430664
-    },
-    {
-      "timestamp": 1480395600,
-      "close": 72.37999725341797
-    },
-    {
-      "timestamp": 1480482000,
-      "close": 72.45999908447266
-    },
-    {
-      "timestamp": 1480568400,
-      "close": 71.80000305175781
-    },
-    {
-      "timestamp": 1480654800,
-      "close": 71.9800033569336
-    },
     {
       "timestamp": 1480914000,
       "close": 72.30999755859375
@@ -26088,6 +26098,26 @@
     {
       "timestamp": 1795789800,
       "close": 81.06999969482422
+    },
+    {
+      "timestamp": 1796014800,
+      "close": 81.95999908447266
+    },
+    {
+      "timestamp": 1796101200,
+      "close": 86.43000030517578
+    },
+    {
+      "timestamp": 1796187600,
+      "close": 86.33999633789062
+    },
+    {
+      "timestamp": 1796274000,
+      "close": 86.51000213623047
+    },
+    {
+      "timestamp": 1796360400,
+      "close": 87.0999984741211
     }
   ]
 }

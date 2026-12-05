@@ -7,10 +7,10 @@
     "source_url": "https://publicreporting.cftc.gov/resource/kh3c-gbw2.json",
     "price_symbol": "HG=F",
     "price_label": "Copper Futures",
-    "record_count": 1067,
+    "record_count": 1069,
     "history_first_date": "2006-06-13",
-    "history_last_date": "2026-11-17",
-    "lookback_weeks": 1067,
+    "history_last_date": "2026-12-01",
+    "lookback_weeks": 1069,
     "cot_source": "data-core"
   },
   "cot": [
@@ -16018,29 +16018,39 @@
       "tertiary_short": 38555.0,
       "tertiary_net": 15173.0,
       "report_family": "disaggregated"
+    },
+    {
+      "date": "2026-11-24",
+      "market_name": "COPPER- #1 - COMMODITY EXCHANGE INC.",
+      "open_interest": 313530.0,
+      "primary_long": 47786.0,
+      "primary_short": 24638.0,
+      "primary_net": 23148.0,
+      "secondary_long": 74532.0,
+      "secondary_short": 102284.0,
+      "secondary_net": -27752.0,
+      "tertiary_long": 53613.0,
+      "tertiary_short": 37038.0,
+      "tertiary_net": 16575.0,
+      "report_family": "disaggregated"
+    },
+    {
+      "date": "2026-12-01",
+      "market_name": "COPPER- #1 - COMMODITY EXCHANGE INC.",
+      "open_interest": 308034.0,
+      "primary_long": 43649.0,
+      "primary_short": 25434.0,
+      "primary_net": 18215.0,
+      "secondary_long": 71314.0,
+      "secondary_short": 100084.0,
+      "secondary_net": -28770.0,
+      "tertiary_long": 56651.0,
+      "tertiary_short": 35927.0,
+      "tertiary_net": 20724.0,
+      "report_family": "disaggregated"
     }
   ],
   "prices": [
-    {
-      "timestamp": 1480309200,
-      "close": 2.6559998989105225
-    },
-    {
-      "timestamp": 1480395600,
-      "close": 2.5950000286102295
-    },
-    {
-      "timestamp": 1480482000,
-      "close": 2.621500015258789
-    },
-    {
-      "timestamp": 1480568400,
-      "close": 2.631500005722046
-    },
-    {
-      "timestamp": 1480654800,
-      "close": 2.615000009536743
-    },
     {
       "timestamp": 1480914000,
       "close": 2.688999891281128
@@ -26084,6 +26094,26 @@
     {
       "timestamp": 1795789800,
       "close": 5.517000198364258
+    },
+    {
+      "timestamp": 1796014800,
+      "close": 5.461999893188477
+    },
+    {
+      "timestamp": 1796101200,
+      "close": 5.504000186920166
+    },
+    {
+      "timestamp": 1796187600,
+      "close": 5.589000225067139
+    },
+    {
+      "timestamp": 1796274000,
+      "close": 5.618000030517578
+    },
+    {
+      "timestamp": 1796360400,
+      "close": 5.578000068664551
     }
   ]
 }

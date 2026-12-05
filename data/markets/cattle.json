@@ -7,10 +7,10 @@
     "source_url": "https://publicreporting.cftc.gov/resource/kh3c-gbw2.json",
     "price_symbol": "LE=F",
     "price_label": "Live Cattle Futures",
-    "record_count": 1067,
+    "record_count": 1069,
     "history_first_date": "2006-06-13",
-    "history_last_date": "2026-11-17",
-    "lookback_weeks": 1067,
+    "history_last_date": "2026-12-01",
+    "lookback_weeks": 1069,
     "cot_source": "data-core"
   },
   "cot": [
@@ -16018,29 +16018,39 @@
       "tertiary_short": 3602.0,
       "tertiary_net": 61962.0,
       "report_family": "disaggregated"
+    },
+    {
+      "date": "2026-11-24",
+      "market_name": "LIVE CATTLE - CHICAGO MERCANTILE EXCHANGE",
+      "open_interest": 409343.0,
+      "primary_long": 68747.0,
+      "primary_short": 21657.0,
+      "primary_net": 47090.0,
+      "secondary_long": 78615.0,
+      "secondary_short": 171508.0,
+      "secondary_net": -92893.0,
+      "tertiary_long": 65015.0,
+      "tertiary_short": 3297.0,
+      "tertiary_net": 61718.0,
+      "report_family": "disaggregated"
+    },
+    {
+      "date": "2026-12-01",
+      "market_name": "LIVE CATTLE - CHICAGO MERCANTILE EXCHANGE",
+      "open_interest": 414469.0,
+      "primary_long": 68443.0,
+      "primary_short": 22460.0,
+      "primary_net": 45983.0,
+      "secondary_long": 83167.0,
+      "secondary_short": 172264.0,
+      "secondary_net": -89097.0,
+      "tertiary_long": 65002.0,
+      "tertiary_short": 3460.0,
+      "tertiary_net": 61542.0,
+      "report_family": "disaggregated"
     }
   ],
   "prices": [
-    {
-      "timestamp": 1480309200,
-      "close": 109.30000305175781
-    },
-    {
-      "timestamp": 1480395600,
-      "close": 108.92500305175781
-    },
-    {
-      "timestamp": 1480482000,
-      "close": 110.75
-    },
-    {
-      "timestamp": 1480568400,
-      "close": 110.57499694824219
-    },
-    {
-      "timestamp": 1480654800,
-      "close": 108.2249984741211
-    },
     {
       "timestamp": 1480914000,
       "close": 107.82499694824219
@@ -26080,6 +26090,26 @@
     {
       "timestamp": 1795789800,
       "close": 224.35000610351562
+    },
+    {
+      "timestamp": 1796014800,
+      "close": 223.5
+    },
+    {
+      "timestamp": 1796101200,
+      "close": 224.6999969482422
+    },
+    {
+      "timestamp": 1796187600,
+      "close": 220.0500030517578
+    },
+    {
+      "timestamp": 1796274000,
+      "close": 220.8000030517578
+    },
+    {
+      "timestamp": 1796360400,
+      "close": 218.5500030517578
     }
   ]
 }

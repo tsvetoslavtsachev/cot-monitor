@@ -7,10 +7,10 @@
     "source_url": "https://publicreporting.cftc.gov/resource/kh3c-gbw2.json",
     "price_symbol": "ZS=F",
     "price_label": "Soybeans Futures",
-    "record_count": 1067,
+    "record_count": 1069,
     "history_first_date": "2006-06-13",
-    "history_last_date": "2026-11-17",
-    "lookback_weeks": 1067,
+    "history_last_date": "2026-12-01",
+    "lookback_weeks": 1069,
     "cot_source": "data-core"
   },
   "cot": [
@@ -16018,29 +16018,39 @@
       "tertiary_short": 46398.0,
       "tertiary_net": 84877.0,
       "report_family": "disaggregated"
+    },
+    {
+      "date": "2026-11-24",
+      "market_name": "SOYBEANS - CHICAGO BOARD OF TRADE",
+      "open_interest": 1178760.0,
+      "primary_long": 155493.0,
+      "primary_short": 43772.0,
+      "primary_net": 111721.0,
+      "secondary_long": 385795.0,
+      "secondary_short": 582308.0,
+      "secondary_net": -196513.0,
+      "tertiary_long": 129713.0,
+      "tertiary_short": 46028.0,
+      "tertiary_net": 83685.0,
+      "report_family": "disaggregated"
+    },
+    {
+      "date": "2026-12-01",
+      "market_name": "SOYBEANS - CHICAGO BOARD OF TRADE",
+      "open_interest": 1186724.0,
+      "primary_long": 161302.0,
+      "primary_short": 33900.0,
+      "primary_net": 127402.0,
+      "secondary_long": 380879.0,
+      "secondary_short": 588768.0,
+      "secondary_net": -207889.0,
+      "tertiary_long": 128983.0,
+      "tertiary_short": 51328.0,
+      "tertiary_net": 77655.0,
+      "report_family": "disaggregated"
     }
   ],
   "prices": [
-    {
-      "timestamp": 1480309200,
-      "close": 1056.0
-    },
-    {
-      "timestamp": 1480395600,
-      "close": 1042.5
-    },
-    {
-      "timestamp": 1480482000,
-      "close": 1032.25
-    },
-    {
-      "timestamp": 1480568400,
-      "close": 1029.75
-    },
-    {
-      "timestamp": 1480654800,
-      "close": 1027.5
-    },
     {
       "timestamp": 1480914000,
       "close": 1043.5
@@ -26080,6 +26090,26 @@
     {
       "timestamp": 1795789800,
       "close": 1266.25
+    },
+    {
+      "timestamp": 1796014800,
+      "close": 1261.0
+    },
+    {
+      "timestamp": 1796101200,
+      "close": 1271.0
+    },
+    {
+      "timestamp": 1796187600,
+      "close": 1273.25
+    },
+    {
+      "timestamp": 1796274000,
+      "close": 1262.0
+    },
+    {
+      "timestamp": 1796360400,
+      "close": 1258.0
     }
   ]
 }

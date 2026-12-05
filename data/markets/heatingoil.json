@@ -7,10 +7,10 @@
     "source_url": "https://publicreporting.cftc.gov/resource/kh3c-gbw2.json",
     "price_symbol": "HO=F",
     "price_label": "Heating Oil Futures",
-    "record_count": 1067,
+    "record_count": 1069,
     "history_first_date": "2006-06-13",
-    "history_last_date": "2026-11-17",
-    "lookback_weeks": 1067,
+    "history_last_date": "2026-12-01",
+    "lookback_weeks": 1069,
     "cot_source": "data-core"
   },
   "cot": [
@@ -16018,29 +16018,39 @@
       "tertiary_short": 8032.0,
       "tertiary_net": 53575.0,
       "report_family": "disaggregated"
+    },
+    {
+      "date": "2026-11-24",
+      "market_name": "NY HARBOR ULSD - NEW YORK MERCANTILE EXCHANGE",
+      "open_interest": 249190.0,
+      "primary_long": 25093.0,
+      "primary_short": 20743.0,
+      "primary_net": 4350.0,
+      "secondary_long": 53164.0,
+      "secondary_short": 122606.0,
+      "secondary_net": -69442.0,
+      "tertiary_long": 60450.0,
+      "tertiary_short": 6580.0,
+      "tertiary_net": 53870.0,
+      "report_family": "disaggregated"
+    },
+    {
+      "date": "2026-12-01",
+      "market_name": "NY HARBOR ULSD - NEW YORK MERCANTILE EXCHANGE",
+      "open_interest": 258878.0,
+      "primary_long": 30200.0,
+      "primary_short": 22751.0,
+      "primary_net": 7449.0,
+      "secondary_long": 56743.0,
+      "secondary_short": 129230.0,
+      "secondary_net": -72487.0,
+      "tertiary_long": 60692.0,
+      "tertiary_short": 5995.0,
+      "tertiary_net": 54697.0,
+      "report_family": "disaggregated"
     }
   ],
   "prices": [
-    {
-      "timestamp": 1480309200,
-      "close": 1.5127999782562256
-    },
-    {
-      "timestamp": 1480395600,
-      "close": 1.4627000093460083
-    },
-    {
-      "timestamp": 1480482000,
-      "close": 1.5708999633789062
-    },
-    {
-      "timestamp": 1480568400,
-      "close": 1.6478999853134155
-    },
-    {
-      "timestamp": 1480654800,
-      "close": 1.6581000089645386
-    },
     {
       "timestamp": 1480914000,
       "close": 1.657099962234497
@@ -26088,6 +26098,26 @@
     {
       "timestamp": 1795789800,
       "close": 3.7144999504089355
+    },
+    {
+      "timestamp": 1796014800,
+      "close": 3.6458001136779785
+    },
+    {
+      "timestamp": 1796101200,
+      "close": 3.75570011138916
+    },
+    {
+      "timestamp": 1796187600,
+      "close": 3.7632999420166016
+    },
+    {
+      "timestamp": 1796274000,
+      "close": 3.590100049972534
+    },
+    {
+      "timestamp": 1796360400,
+      "close": 3.4600000381469727
     }
   ]
 }

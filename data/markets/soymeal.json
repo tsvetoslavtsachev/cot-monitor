@@ -7,10 +7,10 @@
     "source_url": "https://publicreporting.cftc.gov/resource/kh3c-gbw2.json",
     "price_symbol": "ZM=F",
     "price_label": "Soybean Meal Futures",
-    "record_count": 1067,
+    "record_count": 1069,
     "history_first_date": "2006-06-13",
-    "history_last_date": "2026-11-17",
-    "lookback_weeks": 1067,
+    "history_last_date": "2026-12-01",
+    "lookback_weeks": 1069,
     "cot_source": "data-core"
   },
   "cot": [
@@ -16018,29 +16018,39 @@
       "tertiary_short": 12496.0,
       "tertiary_net": 107271.0,
       "report_family": "disaggregated"
+    },
+    {
+      "date": "2026-11-24",
+      "market_name": "SOYBEAN MEAL - CHICAGO BOARD OF TRADE",
+      "open_interest": 647279.0,
+      "primary_long": 137043.0,
+      "primary_short": 25782.0,
+      "primary_net": 111261.0,
+      "secondary_long": 111153.0,
+      "secondary_short": 362775.0,
+      "secondary_net": -251622.0,
+      "tertiary_long": 116417.0,
+      "tertiary_short": 20339.0,
+      "tertiary_net": 96078.0,
+      "report_family": "disaggregated"
+    },
+    {
+      "date": "2026-12-01",
+      "market_name": "SOYBEAN MEAL - CHICAGO BOARD OF TRADE",
+      "open_interest": 658329.0,
+      "primary_long": 167937.0,
+      "primary_short": 17196.0,
+      "primary_net": 150741.0,
+      "secondary_long": 95742.0,
+      "secondary_short": 379100.0,
+      "secondary_net": -283358.0,
+      "tertiary_long": 117878.0,
+      "tertiary_short": 24067.0,
+      "tertiary_net": 93811.0,
+      "report_family": "disaggregated"
     }
   ],
   "prices": [
-    {
-      "timestamp": 1480309200,
-      "close": 325.8999938964844
-    },
-    {
-      "timestamp": 1480395600,
-      "close": 321.70001220703125
-    },
-    {
-      "timestamp": 1480482000,
-      "close": 316.3999938964844
-    },
-    {
-      "timestamp": 1480568400,
-      "close": 310.8999938964844
-    },
-    {
-      "timestamp": 1480654800,
-      "close": 310.70001220703125
-    },
     {
       "timestamp": 1480914000,
       "close": 317.70001220703125
@@ -26080,6 +26090,26 @@
     {
       "timestamp": 1795789800,
       "close": 366.29998779296875
+    },
+    {
+      "timestamp": 1796014800,
+      "close": 364.6000061035156
+    },
+    {
+      "timestamp": 1796101200,
+      "close": 367.5
+    },
+    {
+      "timestamp": 1796187600,
+      "close": 365.79998779296875
+    },
+    {
+      "timestamp": 1796274000,
+      "close": 358.0
+    },
+    {
+      "timestamp": 1796360400,
+      "close": 355.79998779296875
     }
   ]
 }

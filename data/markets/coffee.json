@@ -7,10 +7,10 @@
     "source_url": "https://publicreporting.cftc.gov/resource/kh3c-gbw2.json",
     "price_symbol": "KC=F",
     "price_label": "Coffee Futures",
-    "record_count": 1067,
+    "record_count": 1069,
     "history_first_date": "2006-06-13",
-    "history_last_date": "2026-11-17",
-    "lookback_weeks": 1067,
+    "history_last_date": "2026-12-01",
+    "lookback_weeks": 1069,
     "cot_source": "data-core"
   },
   "cot": [
@@ -16018,29 +16018,39 @@
       "tertiary_short": 16997.0,
       "tertiary_net": 10377.0,
       "report_family": "disaggregated"
+    },
+    {
+      "date": "2026-11-24",
+      "market_name": "COFFEE C - ICE FUTURES U.S.",
+      "open_interest": 177543.0,
+      "primary_long": 28415.0,
+      "primary_short": 24670.0,
+      "primary_net": 3745.0,
+      "secondary_long": 39216.0,
+      "secondary_short": 54195.0,
+      "secondary_net": -14979.0,
+      "tertiary_long": 28213.0,
+      "tertiary_short": 17294.0,
+      "tertiary_net": 10919.0,
+      "report_family": "disaggregated"
+    },
+    {
+      "date": "2026-12-01",
+      "market_name": "COFFEE C - ICE FUTURES U.S.",
+      "open_interest": 175238.0,
+      "primary_long": 26753.0,
+      "primary_short": 24093.0,
+      "primary_net": 2660.0,
+      "secondary_long": 39214.0,
+      "secondary_short": 53061.0,
+      "secondary_net": -13847.0,
+      "tertiary_long": 27981.0,
+      "tertiary_short": 17085.0,
+      "tertiary_net": 10896.0,
+      "report_family": "disaggregated"
     }
   ],
   "prices": [
-    {
-      "timestamp": 1480309200,
-      "close": 153.0
-    },
-    {
-      "timestamp": 1480395600,
-      "close": 149.89999389648438
-    },
-    {
-      "timestamp": 1480482000,
-      "close": 147.5
-    },
-    {
-      "timestamp": 1480568400,
-      "close": 141.8000030517578
-    },
-    {
-      "timestamp": 1480654800,
-      "close": 141.1999969482422
-    },
     {
       "timestamp": 1480914000,
       "close": 140.1999969482422
@@ -26088,6 +26098,26 @@
     {
       "timestamp": 1795789800,
       "close": 280.8500061035156
+    },
+    {
+      "timestamp": 1796014800,
+      "close": 272.70001220703125
+    },
+    {
+      "timestamp": 1796101200,
+      "close": 267.25
+    },
+    {
+      "timestamp": 1796187600,
+      "close": 270.3500061035156
+    },
+    {
+      "timestamp": 1796274000,
+      "close": 275.3500061035156
+    },
+    {
+      "timestamp": 1796360400,
+      "close": 271.95001220703125
     }
   ]
 }

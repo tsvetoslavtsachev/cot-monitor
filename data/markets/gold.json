@@ -7,10 +7,10 @@
     "source_url": "https://publicreporting.cftc.gov/resource/kh3c-gbw2.json",
     "price_symbol": "GC=F",
     "price_label": "Gold Futures",
-    "record_count": 1067,
+    "record_count": 1069,
     "history_first_date": "2006-06-13",
-    "history_last_date": "2026-11-17",
-    "lookback_weeks": 1067,
+    "history_last_date": "2026-12-01",
+    "lookback_weeks": 1069,
     "cot_source": "data-core"
   },
   "cot": [
@@ -16018,29 +16018,39 @@
       "tertiary_short": 205955.0,
       "tertiary_net": -183238.0,
       "report_family": "disaggregated"
+    },
+    {
+      "date": "2026-11-24",
+      "market_name": "GOLD - COMMODITY EXCHANGE INC.",
+      "open_interest": 521746.0,
+      "primary_long": 122585.0,
+      "primary_short": 22061.0,
+      "primary_net": 100524.0,
+      "secondary_long": 16322.0,
+      "secondary_short": 22392.0,
+      "secondary_net": -6070.0,
+      "tertiary_long": 20294.0,
+      "tertiary_short": 190745.0,
+      "tertiary_net": -170451.0,
+      "report_family": "disaggregated"
+    },
+    {
+      "date": "2026-12-01",
+      "market_name": "GOLD - COMMODITY EXCHANGE INC.",
+      "open_interest": 511186.0,
+      "primary_long": 121284.0,
+      "primary_short": 28722.0,
+      "primary_net": 92562.0,
+      "secondary_long": 16904.0,
+      "secondary_short": 16113.0,
+      "secondary_net": 791.0,
+      "tertiary_long": 25173.0,
+      "tertiary_short": 192918.0,
+      "tertiary_net": -167745.0,
+      "report_family": "disaggregated"
     }
   ],
   "prices": [
-    {
-      "timestamp": 1480309200,
-      "close": 1190.5999755859375
-    },
-    {
-      "timestamp": 1480395600,
-      "close": 1187.9000244140625
-    },
-    {
-      "timestamp": 1480482000,
-      "close": 1170.800048828125
-    },
-    {
-      "timestamp": 1480568400,
-      "close": 1166.9000244140625
-    },
-    {
-      "timestamp": 1480654800,
-      "close": 1175.0999755859375
-    },
     {
       "timestamp": 1480914000,
       "close": 1174.0
@@ -26084,6 +26094,26 @@
     {
       "timestamp": 1795789800,
       "close": 3639.60009765625
+    },
+    {
+      "timestamp": 1796014800,
+      "close": 3665.800048828125
+    },
+    {
+      "timestamp": 1796101200,
+      "close": 3627.699951171875
+    },
+    {
+      "timestamp": 1796187600,
+      "close": 3679.5
+    },
+    {
+      "timestamp": 1796274000,
+      "close": 3770.89990234375
+    },
+    {
+      "timestamp": 1796360400,
+      "close": 3783.300048828125
     }
   ]
 }

@@ -7,10 +7,10 @@
     "source_url": "https://publicreporting.cftc.gov/resource/kh3c-gbw2.json",
     "price_symbol": "BZ=F",
     "price_label": "Brent Futures",
-    "record_count": 250,
+    "record_count": 252,
     "history_first_date": "2022-02-08",
-    "history_last_date": "2026-11-17",
-    "lookback_weeks": 250,
+    "history_last_date": "2026-12-01",
+    "lookback_weeks": 252,
     "cot_source": "data-core"
   },
   "cot": [
@@ -3763,29 +3763,39 @@
       "tertiary_short": 0.0,
       "tertiary_net": 67690.0,
       "report_family": "disaggregated"
+    },
+    {
+      "date": "2026-11-24",
+      "market_name": "BRENT LAST DAY - NEW YORK MERCANTILE EXCHANGE",
+      "open_interest": 261455.0,
+      "primary_long": 3925.0,
+      "primary_short": 480.0,
+      "primary_net": 3445.0,
+      "secondary_long": 24269.0,
+      "secondary_short": 64697.0,
+      "secondary_net": -40428.0,
+      "tertiary_long": 72199.0,
+      "tertiary_short": 0.0,
+      "tertiary_net": 72199.0,
+      "report_family": "disaggregated"
+    },
+    {
+      "date": "2026-12-01",
+      "market_name": "BRENT LAST DAY - NEW YORK MERCANTILE EXCHANGE",
+      "open_interest": 250018.0,
+      "primary_long": 3639.0,
+      "primary_short": 1038.0,
+      "primary_net": 2601.0,
+      "secondary_long": 22183.0,
+      "secondary_short": 59558.0,
+      "secondary_net": -37375.0,
+      "tertiary_long": 69514.0,
+      "tertiary_short": 8.0,
+      "tertiary_net": 69506.0,
+      "report_family": "disaggregated"
     }
   ],
   "prices": [
-    {
-      "timestamp": 1480309200,
-      "close": 48.2400016784668
-    },
-    {
-      "timestamp": 1480395600,
-      "close": 46.380001068115234
-    },
-    {
-      "timestamp": 1480482000,
-      "close": 50.470001220703125
-    },
-    {
-      "timestamp": 1480568400,
-      "close": 50.459999084472656
-    },
-    {
-      "timestamp": 1480654800,
-      "close": 54.459999084472656
-    },
     {
       "timestamp": 1480914000,
       "close": 54.939998626708984
@@ -13833,6 +13843,26 @@
     {
       "timestamp": 1795789800,
       "close": 95.44000244140625
+    },
+    {
+      "timestamp": 1796014800,
+      "close": 95.66000366210938
+    },
+    {
+      "timestamp": 1796101200,
+      "close": 94.79000091552734
+    },
+    {
+      "timestamp": 1796187600,
+      "close": 95.33000183105469
+    },
+    {
+      "timestamp": 1796274000,
+      "close": 92.94000244140625
+    },
+    {
+      "timestamp": 1796360400,
+      "close": 91.62999725341797
     }
   ]
 }

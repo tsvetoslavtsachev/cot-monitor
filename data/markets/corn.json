@@ -7,10 +7,10 @@
     "source_url": "https://publicreporting.cftc.gov/resource/kh3c-gbw2.json",
     "price_symbol": "ZC=F",
     "price_label": "Corn Futures",
-    "record_count": 1067,
+    "record_count": 1069,
     "history_first_date": "2006-06-13",
-    "history_last_date": "2026-11-17",
-    "lookback_weeks": 1067,
+    "history_last_date": "2026-12-01",
+    "lookback_weeks": 1069,
     "cot_source": "data-core"
   },
   "cot": [
@@ -16018,29 +16018,39 @@
       "tertiary_short": 18759.0,
       "tertiary_net": 327253.0,
       "report_family": "disaggregated"
+    },
+    {
+      "date": "2026-11-24",
+      "market_name": "CORN - CHICAGO BOARD OF TRADE",
+      "open_interest": 2260541.0,
+      "primary_long": 214228.0,
+      "primary_short": 309120.0,
+      "primary_net": -94892.0,
+      "secondary_long": 562938.0,
+      "secondary_short": 842017.0,
+      "secondary_net": -279079.0,
+      "tertiary_long": 332336.0,
+      "tertiary_short": 12878.0,
+      "tertiary_net": 319458.0,
+      "report_family": "disaggregated"
+    },
+    {
+      "date": "2026-12-01",
+      "market_name": "CORN - CHICAGO BOARD OF TRADE",
+      "open_interest": 2231256.0,
+      "primary_long": 217964.0,
+      "primary_short": 326334.0,
+      "primary_net": -108370.0,
+      "secondary_long": 541280.0,
+      "secondary_short": 826956.0,
+      "secondary_net": -285676.0,
+      "tertiary_long": 323419.0,
+      "tertiary_short": 12215.0,
+      "tertiary_net": 311204.0,
+      "report_family": "disaggregated"
     }
   ],
   "prices": [
-    {
-      "timestamp": 1480309200,
-      "close": 348.5
-    },
-    {
-      "timestamp": 1480395600,
-      "close": 336.75
-    },
-    {
-      "timestamp": 1480482000,
-      "close": 336.75
-    },
-    {
-      "timestamp": 1480568400,
-      "close": 331.75
-    },
-    {
-      "timestamp": 1480654800,
-      "close": 337.5
-    },
     {
       "timestamp": 1480914000,
       "close": 349.5
@@ -26072,6 +26082,26 @@
     {
       "timestamp": 1795789800,
       "close": 446.75
+    },
+    {
+      "timestamp": 1796014800,
+      "close": 440.5
+    },
+    {
+      "timestamp": 1796101200,
+      "close": 446.0
+    },
+    {
+      "timestamp": 1796187600,
+      "close": 449.0
+    },
+    {
+      "timestamp": 1796274000,
+      "close": 450.0
+    },
+    {
+      "timestamp": 1796360400,
+      "close": 444.5
     }
   ]
 }

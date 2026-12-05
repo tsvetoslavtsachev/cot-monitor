@@ -7,10 +7,10 @@
     "source_url": "https://publicreporting.cftc.gov/resource/gpe5-46if.json",
     "price_symbol": "^VIX",
     "price_label": "VIX",
-    "record_count": 1026,
+    "record_count": 1028,
     "history_first_date": "2006-08-29",
-    "history_last_date": "2026-11-17",
-    "lookback_weeks": 1026,
+    "history_last_date": "2026-12-01",
+    "lookback_weeks": 1028,
     "cot_source": "data-core"
   },
   "cot": [
@@ -15403,29 +15403,39 @@
       "tertiary_short": 29202.0,
       "tertiary_net": 61575.0,
       "report_family": "tff"
+    },
+    {
+      "date": "2026-11-24",
+      "market_name": "VIX FUTURES - CBOE FUTURES EXCHANGE",
+      "open_interest": 357608.0,
+      "primary_long": 65078.0,
+      "primary_short": 119555.0,
+      "primary_net": -54477.0,
+      "secondary_long": 84043.0,
+      "secondary_short": 37588.0,
+      "secondary_net": 46455.0,
+      "tertiary_long": 67938.0,
+      "tertiary_short": 52906.0,
+      "tertiary_net": 15032.0,
+      "report_family": "tff"
+    },
+    {
+      "date": "2026-12-01",
+      "market_name": "VIX FUTURES - CBOE FUTURES EXCHANGE",
+      "open_interest": 318554.0,
+      "primary_long": 53146.0,
+      "primary_short": 88768.0,
+      "primary_net": -35622.0,
+      "secondary_long": 89591.0,
+      "secondary_short": 33353.0,
+      "secondary_net": 56238.0,
+      "tertiary_long": 36265.0,
+      "tertiary_short": 54771.0,
+      "tertiary_net": -18506.0,
+      "report_family": "tff"
     }
   ],
   "prices": [
-    {
-      "timestamp": 1480320000,
-      "close": 13.149999618530273
-    },
-    {
-      "timestamp": 1480406400,
-      "close": 12.899999618530273
-    },
-    {
-      "timestamp": 1480492800,
-      "close": 13.329999923706055
-    },
-    {
-      "timestamp": 1480579200,
-      "close": 14.069999694824219
-    },
-    {
-      "timestamp": 1480665600,
-      "close": 14.119999885559082
-    },
     {
       "timestamp": 1480924800,
       "close": 12.140000343322754
@@ -25473,6 +25483,26 @@
     {
       "timestamp": 1795766400,
       "close": 23.809999465942383
+    },
+    {
+      "timestamp": 1796025600,
+      "close": 21.959999084472656
+    },
+    {
+      "timestamp": 1796112000,
+      "close": 19.260000228881836
+    },
+    {
+      "timestamp": 1796198400,
+      "close": 18.3799991607666
+    },
+    {
+      "timestamp": 1796284800,
+      "close": 18.459999084472656
+    },
+    {
+      "timestamp": 1796371200,
+      "close": 21.670000076293945
     }
   ]
 }

@@ -7,10 +7,10 @@
     "source_url": "https://publicreporting.cftc.gov/resource/kh3c-gbw2.json",
     "price_symbol": "SI=F",
     "price_label": "Silver Futures",
-    "record_count": 1067,
+    "record_count": 1069,
     "history_first_date": "2006-06-13",
-    "history_last_date": "2026-11-17",
-    "lookback_weeks": 1067,
+    "history_last_date": "2026-12-01",
+    "lookback_weeks": 1069,
     "cot_source": "data-core"
   },
   "cot": [
@@ -16018,29 +16018,39 @@
       "tertiary_short": 40322.0,
       "tertiary_net": -15498.0,
       "report_family": "disaggregated"
+    },
+    {
+      "date": "2026-11-24",
+      "market_name": "SILVER - COMMODITY EXCHANGE INC.",
+      "open_interest": 135278.0,
+      "primary_long": 13870.0,
+      "primary_short": 16633.0,
+      "primary_net": -2763.0,
+      "secondary_long": 5190.0,
+      "secondary_short": 15782.0,
+      "secondary_net": -10592.0,
+      "tertiary_long": 23876.0,
+      "tertiary_short": 38269.0,
+      "tertiary_net": -14393.0,
+      "report_family": "disaggregated"
+    },
+    {
+      "date": "2026-12-01",
+      "market_name": "SILVER - COMMODITY EXCHANGE INC.",
+      "open_interest": 128886.0,
+      "primary_long": 14933.0,
+      "primary_short": 17603.0,
+      "primary_net": -2670.0,
+      "secondary_long": 3771.0,
+      "secondary_short": 14860.0,
+      "secondary_net": -11089.0,
+      "tertiary_long": 25939.0,
+      "tertiary_short": 38633.0,
+      "tertiary_net": -12694.0,
+      "report_family": "disaggregated"
     }
   ],
   "prices": [
-    {
-      "timestamp": 1480309200,
-      "close": 16.577999114990234
-    },
-    {
-      "timestamp": 1480395600,
-      "close": 16.660999298095703
-    },
-    {
-      "timestamp": 1480482000,
-      "close": 16.4060001373291
-    },
-    {
-      "timestamp": 1480568400,
-      "close": 16.427000045776367
-    },
-    {
-      "timestamp": 1480654800,
-      "close": 16.753000259399414
-    },
     {
       "timestamp": 1480914000,
       "close": 16.823999404907227
@@ -26080,6 +26090,26 @@
     {
       "timestamp": 1795789800,
       "close": 43.16699981689453
+    },
+    {
+      "timestamp": 1796014800,
+      "close": 42.917999267578125
+    },
+    {
+      "timestamp": 1796101200,
+      "close": 42.79800033569336
+    },
+    {
+      "timestamp": 1796187600,
+      "close": 44.23699951171875
+    },
+    {
+      "timestamp": 1796274000,
+      "close": 45.92599868774414
+    },
+    {
+      "timestamp": 1796360400,
+      "close": 45.68299865722656
     }
   ]
 }

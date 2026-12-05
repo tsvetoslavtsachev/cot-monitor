@@ -7,10 +7,10 @@
     "source_url": "https://publicreporting.cftc.gov/resource/gpe5-46if.json",
     "price_symbol": "6A=F",
     "price_label": "AUD/USD",
-    "record_count": 1067,
+    "record_count": 1069,
     "history_first_date": "2006-06-13",
-    "history_last_date": "2026-11-17",
-    "lookback_weeks": 1067,
+    "history_last_date": "2026-12-01",
+    "lookback_weeks": 1069,
     "cot_source": "data-core"
   },
   "cot": [
@@ -16018,29 +16018,39 @@
       "tertiary_short": 37925.0,
       "tertiary_net": 134260.0,
       "report_family": "tff"
+    },
+    {
+      "date": "2026-11-24",
+      "market_name": "AUSTRALIAN DOLLAR - CHICAGO MERCANTILE EXCHANGE",
+      "open_interest": 490923.0,
+      "primary_long": 75956.0,
+      "primary_short": 39976.0,
+      "primary_net": 35980.0,
+      "secondary_long": 67504.0,
+      "secondary_short": 244785.0,
+      "secondary_net": -177281.0,
+      "tertiary_long": 174892.0,
+      "tertiary_short": 39283.0,
+      "tertiary_net": 135609.0,
+      "report_family": "tff"
+    },
+    {
+      "date": "2026-12-01",
+      "market_name": "AUSTRALIAN DOLLAR - CHICAGO MERCANTILE EXCHANGE",
+      "open_interest": 492351.0,
+      "primary_long": 61673.0,
+      "primary_short": 52052.0,
+      "primary_net": 9621.0,
+      "secondary_long": 65637.0,
+      "secondary_short": 203197.0,
+      "secondary_net": -137560.0,
+      "tertiary_long": 204529.0,
+      "tertiary_short": 80738.0,
+      "tertiary_net": 123791.0,
+      "report_family": "tff"
     }
   ],
   "prices": [
-    {
-      "timestamp": 1480309200,
-      "close": 0.746999979019165
-    },
-    {
-      "timestamp": 1480395600,
-      "close": 0.7484999895095825
-    },
-    {
-      "timestamp": 1480482000,
-      "close": 0.7386000156402588
-    },
-    {
-      "timestamp": 1480568400,
-      "close": 0.7409999966621399
-    },
-    {
-      "timestamp": 1480654800,
-      "close": 0.7441999912261963
-    },
     {
       "timestamp": 1480914000,
       "close": 0.7475000023841858
@@ -26088,6 +26098,26 @@
     {
       "timestamp": 1795789800,
       "close": 0.6644499897956848
+    },
+    {
+      "timestamp": 1796014800,
+      "close": 0.6608999967575073
+    },
+    {
+      "timestamp": 1796101200,
+      "close": 0.6626999974250793
+    },
+    {
+      "timestamp": 1796187600,
+      "close": 0.6639999747276306
+    },
+    {
+      "timestamp": 1796274000,
+      "close": 0.6624500155448914
+    },
+    {
+      "timestamp": 1796360400,
+      "close": 0.6583499908447266
     }
   ]
 }

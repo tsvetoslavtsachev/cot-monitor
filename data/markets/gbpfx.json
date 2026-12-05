@@ -7,10 +7,10 @@
     "source_url": "https://publicreporting.cftc.gov/resource/gpe5-46if.json",
     "price_symbol": "GBPUSD=X",
     "price_label": "GBP/USD",
-    "record_count": 1067,
+    "record_count": 1069,
     "history_first_date": "2006-06-13",
-    "history_last_date": "2026-11-17",
-    "lookback_weeks": 1067,
+    "history_last_date": "2026-12-01",
+    "lookback_weeks": 1069,
     "cot_source": "data-core"
   },
   "cot": [
@@ -16018,29 +16018,39 @@
       "tertiary_short": 10835.0,
       "tertiary_net": 89528.0,
       "report_family": "tff"
+    },
+    {
+      "date": "2026-11-24",
+      "market_name": "BRITISH POUND - CHICAGO MERCANTILE EXCHANGE",
+      "open_interest": 258288.0,
+      "primary_long": 72815.0,
+      "primary_short": 45907.0,
+      "primary_net": 26908.0,
+      "secondary_long": 20447.0,
+      "secondary_short": 119553.0,
+      "secondary_net": -99106.0,
+      "tertiary_long": 98467.0,
+      "tertiary_short": 9114.0,
+      "tertiary_net": 89353.0,
+      "report_family": "tff"
+    },
+    {
+      "date": "2026-12-01",
+      "market_name": "BRITISH POUND - CHICAGO MERCANTILE EXCHANGE",
+      "open_interest": 281929.0,
+      "primary_long": 71057.0,
+      "primary_short": 50364.0,
+      "primary_net": 20693.0,
+      "secondary_long": 20673.0,
+      "secondary_short": 115258.0,
+      "secondary_net": -94585.0,
+      "tertiary_long": 125102.0,
+      "tertiary_short": 31577.0,
+      "tertiary_net": 93525.0,
+      "report_family": "tff"
     }
   ],
   "prices": [
-    {
-      "timestamp": 1480291200,
-      "close": 1.248127818107605
-    },
-    {
-      "timestamp": 1480377600,
-      "close": 1.2411566972732544
-    },
-    {
-      "timestamp": 1480464000,
-      "close": 1.249219298362732
-    },
-    {
-      "timestamp": 1480550400,
-      "close": 1.2517211437225342
-    },
-    {
-      "timestamp": 1480636800,
-      "close": 1.2589701414108276
-    },
     {
       "timestamp": 1480896000,
       "close": 1.266784906387329
@@ -26428,6 +26438,26 @@
     {
       "timestamp": 1795737600,
       "close": 1.3107362985610962
+    },
+    {
+      "timestamp": 1795996800,
+      "close": 1.3096497058868408
+    },
+    {
+      "timestamp": 1796083200,
+      "close": 1.3041210174560547
+    },
+    {
+      "timestamp": 1796169600,
+      "close": 1.3015241622924805
+    },
+    {
+      "timestamp": 1796256000,
+      "close": 1.3017274141311646
+    },
+    {
+      "timestamp": 1796342400,
+      "close": 1.2965795993804932
     }
   ]
 }

@@ -7,10 +7,10 @@
     "source_url": "https://publicreporting.cftc.gov/resource/kh3c-gbw2.json",
     "price_symbol": "SB=F",
     "price_label": "Sugar Futures",
-    "record_count": 1067,
+    "record_count": 1069,
     "history_first_date": "2006-06-13",
-    "history_last_date": "2026-11-17",
-    "lookback_weeks": 1067,
+    "history_last_date": "2026-12-01",
+    "lookback_weeks": 1069,
     "cot_source": "data-core"
   },
   "cot": [
@@ -16018,29 +16018,39 @@
       "tertiary_short": 166572.0,
       "tertiary_net": 94520.0,
       "report_family": "disaggregated"
+    },
+    {
+      "date": "2026-11-24",
+      "market_name": "SUGAR NO. 11 - ICE FUTURES U.S.",
+      "open_interest": 1390764.0,
+      "primary_long": 235039.0,
+      "primary_short": 86199.0,
+      "primary_net": 148840.0,
+      "secondary_long": 272943.0,
+      "secondary_short": 551449.0,
+      "secondary_net": -278506.0,
+      "tertiary_long": 260111.0,
+      "tertiary_short": 160283.0,
+      "tertiary_net": 99828.0,
+      "report_family": "disaggregated"
+    },
+    {
+      "date": "2026-12-01",
+      "market_name": "SUGAR NO. 11 - ICE FUTURES U.S.",
+      "open_interest": 1408572.0,
+      "primary_long": 236314.0,
+      "primary_short": 78948.0,
+      "primary_net": 157366.0,
+      "secondary_long": 275425.0,
+      "secondary_short": 560185.0,
+      "secondary_net": -284760.0,
+      "tertiary_long": 252779.0,
+      "tertiary_short": 170514.0,
+      "tertiary_net": 82265.0,
+      "report_family": "disaggregated"
     }
   ],
   "prices": [
-    {
-      "timestamp": 1480309200,
-      "close": 19.940000534057617
-    },
-    {
-      "timestamp": 1480395600,
-      "close": 19.65999984741211
-    },
-    {
-      "timestamp": 1480482000,
-      "close": 19.809999465942383
-    },
-    {
-      "timestamp": 1480568400,
-      "close": 19.360000610351562
-    },
-    {
-      "timestamp": 1480654800,
-      "close": 19.1200008392334
-    },
     {
       "timestamp": 1480914000,
       "close": 18.940000534057617
@@ -26088,6 +26098,26 @@
     {
       "timestamp": 1795789800,
       "close": 18.770000457763672
+    },
+    {
+      "timestamp": 1796014800,
+      "close": 18.68000030517578
+    },
+    {
+      "timestamp": 1796101200,
+      "close": 18.299999237060547
+    },
+    {
+      "timestamp": 1796187600,
+      "close": 18.1200008392334
+    },
+    {
+      "timestamp": 1796274000,
+      "close": 18.149999618530273
+    },
+    {
+      "timestamp": 1796360400,
+      "close": 18.079999923706055
     }
   ]
 }

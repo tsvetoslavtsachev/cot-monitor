@@ -7,10 +7,10 @@
     "source_url": "https://publicreporting.cftc.gov/resource/gpe5-46if.json",
     "price_symbol": "BTC-USD",
     "price_label": "BTC/USD",
-    "record_count": 450,
+    "record_count": 452,
     "history_first_date": "2018-04-10",
-    "history_last_date": "2026-11-17",
-    "lookback_weeks": 450,
+    "history_last_date": "2026-12-01",
+    "lookback_weeks": 452,
     "cot_source": "data-core"
   },
   "cot": [
@@ -6763,37 +6763,39 @@
       "tertiary_short": 5511.0,
       "tertiary_net": -503.0,
       "report_family": "tff"
+    },
+    {
+      "date": "2026-11-24",
+      "market_name": "BITCOIN - CHICAGO MERCANTILE EXCHANGE",
+      "open_interest": 16679.0,
+      "primary_long": 4787.0,
+      "primary_short": 5728.0,
+      "primary_net": -941.0,
+      "secondary_long": 3467.0,
+      "secondary_short": 2262.0,
+      "secondary_net": 1205.0,
+      "tertiary_long": 4501.0,
+      "tertiary_short": 3945.0,
+      "tertiary_net": 556.0,
+      "report_family": "tff"
+    },
+    {
+      "date": "2026-12-01",
+      "market_name": "BITCOIN - CHICAGO MERCANTILE EXCHANGE",
+      "open_interest": 16424.0,
+      "primary_long": 5211.0,
+      "primary_short": 6079.0,
+      "primary_net": -868.0,
+      "secondary_long": 3745.0,
+      "secondary_short": 2782.0,
+      "secondary_net": 963.0,
+      "tertiary_long": 4762.0,
+      "tertiary_short": 3570.0,
+      "tertiary_net": 1192.0,
+      "report_family": "tff"
     }
   ],
   "prices": [
-    {
-      "timestamp": 1480291200,
-      "close": 735.81298828125
-    },
-    {
-      "timestamp": 1480377600,
-      "close": 735.60400390625
-    },
-    {
-      "timestamp": 1480464000,
-      "close": 745.6909790039062
-    },
-    {
-      "timestamp": 1480550400,
-      "close": 756.7739868164062
-    },
-    {
-      "timestamp": 1480636800,
-      "close": 777.9439697265625
-    },
-    {
-      "timestamp": 1480723200,
-      "close": 771.155029296875
-    },
-    {
-      "timestamp": 1480809600,
-      "close": 773.8720092773438
-    },
     {
       "timestamp": 1480896000,
       "close": 758.7000122070312
@@ -21376,7 +21378,31 @@
     },
     {
       "timestamp": 1795824000,
-      "close": 59249.921875
+      "close": 59321.421875
+    },
+    {
+      "timestamp": 1795910400,
+      "close": 59959.484375
+    },
+    {
+      "timestamp": 1795996800,
+      "close": 59535.66015625
+    },
+    {
+      "timestamp": 1796083200,
+      "close": 59621.58203125
+    },
+    {
+      "timestamp": 1796169600,
+      "close": 58867.9921875
+    },
+    {
+      "timestamp": 1796256000,
+      "close": 52760.890625
+    },
+    {
+      "timestamp": 1796428800,
+      "close": 44495.26953125
     }
   ]
 }

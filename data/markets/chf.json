@@ -7,10 +7,10 @@
     "source_url": "https://publicreporting.cftc.gov/resource/gpe5-46if.json",
     "price_symbol": "6S=F",
     "price_label": "CHF/USD",
-    "record_count": 1067,
+    "record_count": 1069,
     "history_first_date": "2006-06-13",
-    "history_last_date": "2026-11-17",
-    "lookback_weeks": 1067,
+    "history_last_date": "2026-12-01",
+    "lookback_weeks": 1069,
     "cot_source": "data-core"
   },
   "cot": [
@@ -16018,29 +16018,39 @@
       "tertiary_short": 22220.0,
       "tertiary_net": 42795.0,
       "report_family": "tff"
+    },
+    {
+      "date": "2026-11-24",
+      "market_name": "SWISS FRANC - CHICAGO MERCANTILE EXCHANGE",
+      "open_interest": 145682.0,
+      "primary_long": 8468.0,
+      "primary_short": 25270.0,
+      "primary_net": -16802.0,
+      "secondary_long": 31336.0,
+      "secondary_short": 40890.0,
+      "secondary_net": -9554.0,
+      "tertiary_long": 64920.0,
+      "tertiary_short": 26283.0,
+      "tertiary_net": 38637.0,
+      "report_family": "tff"
+    },
+    {
+      "date": "2026-12-01",
+      "market_name": "SWISS FRANC - CHICAGO MERCANTILE EXCHANGE",
+      "open_interest": 138982.0,
+      "primary_long": 9983.0,
+      "primary_short": 22038.0,
+      "primary_net": -12055.0,
+      "secondary_long": 21653.0,
+      "secondary_short": 36280.0,
+      "secondary_net": -14627.0,
+      "tertiary_long": 72551.0,
+      "tertiary_short": 37485.0,
+      "tertiary_net": 35066.0,
+      "report_family": "tff"
     }
   ],
   "prices": [
-    {
-      "timestamp": 1480309200,
-      "close": 0.9872000217437744
-    },
-    {
-      "timestamp": 1480395600,
-      "close": 0.989799976348877
-    },
-    {
-      "timestamp": 1480482000,
-      "close": 0.9843999743461609
-    },
-    {
-      "timestamp": 1480568400,
-      "close": 0.9889000058174133
-    },
-    {
-      "timestamp": 1480654800,
-      "close": 0.9898999929428101
-    },
     {
       "timestamp": 1480914000,
       "close": 0.9941999912261963
@@ -26088,6 +26098,26 @@
     {
       "timestamp": 1795789800,
       "close": 1.1980500221252441
+    },
+    {
+      "timestamp": 1796014800,
+      "close": 1.190500020980835
+    },
+    {
+      "timestamp": 1796101200,
+      "close": 1.1826000213623047
+    },
+    {
+      "timestamp": 1796187600,
+      "close": 1.1791499853134155
+    },
+    {
+      "timestamp": 1796274000,
+      "close": 1.1753000020980835
+    },
+    {
+      "timestamp": 1796360400,
+      "close": 1.1749500036239624
     }
   ]
 }
