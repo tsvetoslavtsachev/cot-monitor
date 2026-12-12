@@ -7,10 +7,10 @@
     "source_url": "https://publicreporting.cftc.gov/resource/kh3c-gbw2.json",
     "price_symbol": "SI=F",
     "price_label": "Silver Futures",
-    "record_count": 1069,
+    "record_count": 1070,
     "history_first_date": "2006-06-13",
-    "history_last_date": "2026-12-01",
-    "lookback_weeks": 1069,
+    "history_last_date": "2026-12-08",
+    "lookback_weeks": 1070,
     "cot_source": "data-core"
   },
   "cot": [
@@ -16048,29 +16048,24 @@
       "tertiary_short": 38633.0,
       "tertiary_net": -12694.0,
       "report_family": "disaggregated"
+    },
+    {
+      "date": "2026-12-08",
+      "market_name": "SILVER - COMMODITY EXCHANGE INC.",
+      "open_interest": 137683.0,
+      "primary_long": 14195.0,
+      "primary_short": 19034.0,
+      "primary_net": -4839.0,
+      "secondary_long": 4451.0,
+      "secondary_short": 14828.0,
+      "secondary_net": -10377.0,
+      "tertiary_long": 26041.0,
+      "tertiary_short": 38132.0,
+      "tertiary_net": -12091.0,
+      "report_family": "disaggregated"
     }
   ],
   "prices": [
-    {
-      "timestamp": 1480914000,
-      "close": 16.823999404907227
-    },
-    {
-      "timestamp": 1481000400,
-      "close": 16.739999771118164
-    },
-    {
-      "timestamp": 1481086800,
-      "close": 17.202999114990234
-    },
-    {
-      "timestamp": 1481173200,
-      "close": 17.024999618530273
-    },
-    {
-      "timestamp": 1481259600,
-      "close": 16.89699935913086
-    },
     {
       "timestamp": 1481518800,
       "close": 17.115999221801758
@@ -26110,6 +26105,26 @@
     {
       "timestamp": 1796360400,
       "close": 45.68299865722656
+    },
+    {
+      "timestamp": 1796619600,
+      "close": 44.63399887084961
+    },
+    {
+      "timestamp": 1796706000,
+      "close": 44.92399978637695
+    },
+    {
+      "timestamp": 1796792400,
+      "close": 45.46699905395508
+    },
+    {
+      "timestamp": 1796878800,
+      "close": 43.90299987792969
+    },
+    {
+      "timestamp": 1796965200,
+      "close": 43.29199981689453
     }
   ]
 }

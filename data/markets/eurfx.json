@@ -7,10 +7,10 @@
     "source_url": "https://publicreporting.cftc.gov/resource/gpe5-46if.json",
     "price_symbol": "EURUSD=X",
     "price_label": "EUR/USD",
-    "record_count": 1069,
+    "record_count": 1070,
     "history_first_date": "2006-06-13",
-    "history_last_date": "2026-12-01",
-    "lookback_weeks": 1069,
+    "history_last_date": "2026-12-08",
+    "lookback_weeks": 1070,
     "cot_source": "data-core"
   },
   "cot": [
@@ -16048,29 +16048,24 @@
       "tertiary_short": 201823.0,
       "tertiary_net": -169125.0,
       "report_family": "tff"
+    },
+    {
+      "date": "2026-12-08",
+      "market_name": "EURO FX - CHICAGO MERCANTILE EXCHANGE",
+      "open_interest": 911914.0,
+      "primary_long": 106604.0,
+      "primary_short": 188184.0,
+      "primary_net": -81580.0,
+      "secondary_long": 491449.0,
+      "secondary_short": 249961.0,
+      "secondary_net": 241488.0,
+      "tertiary_long": 40473.0,
+      "tertiary_short": 233588.0,
+      "tertiary_net": -193115.0,
+      "report_family": "tff"
     }
   ],
   "prices": [
-    {
-      "timestamp": 1480896000,
-      "close": 1.0582010746002197
-    },
-    {
-      "timestamp": 1480982400,
-      "close": 1.0757315158843994
-    },
-    {
-      "timestamp": 1481068800,
-      "close": 1.0720411539077759
-    },
-    {
-      "timestamp": 1481155200,
-      "close": 1.0761945247650146
-    },
-    {
-      "timestamp": 1481241600,
-      "close": 1.062134861946106
-    },
     {
       "timestamp": 1481500800,
       "close": 1.0547411441802979
@@ -26458,6 +26453,26 @@
     {
       "timestamp": 1796342400,
       "close": 1.0813149213790894
+    },
+    {
+      "timestamp": 1796601600,
+      "close": 1.0821573734283447
+    },
+    {
+      "timestamp": 1796688000,
+      "close": 1.0871455669403076
+    },
+    {
+      "timestamp": 1796774400,
+      "close": 1.0866022109985352
+    },
+    {
+      "timestamp": 1796860800,
+      "close": 1.0892059803009033
+    },
+    {
+      "timestamp": 1796947200,
+      "close": 1.0761945247650146
     }
   ]
 }

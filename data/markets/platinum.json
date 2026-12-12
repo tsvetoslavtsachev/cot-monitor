@@ -7,10 +7,10 @@
     "source_url": "https://publicreporting.cftc.gov/resource/kh3c-gbw2.json",
     "price_symbol": "PL=F",
     "price_label": "Platinum Futures",
-    "record_count": 1069,
+    "record_count": 1070,
     "history_first_date": "2006-06-13",
-    "history_last_date": "2026-12-01",
-    "lookback_weeks": 1069,
+    "history_last_date": "2026-12-08",
+    "lookback_weeks": 1070,
     "cot_source": "data-core"
   },
   "cot": [
@@ -16048,29 +16048,24 @@
       "tertiary_short": 24105.0,
       "tertiary_net": -5225.0,
       "report_family": "disaggregated"
+    },
+    {
+      "date": "2026-12-08",
+      "market_name": "PLATINUM - NEW YORK MERCANTILE EXCHANGE",
+      "open_interest": 117246.0,
+      "primary_long": 19264.0,
+      "primary_short": 26032.0,
+      "primary_net": -6768.0,
+      "secondary_long": 11880.0,
+      "secondary_short": 13473.0,
+      "secondary_net": -1593.0,
+      "tertiary_long": 18524.0,
+      "tertiary_short": 22702.0,
+      "tertiary_net": -4178.0,
+      "report_family": "disaggregated"
     }
   ],
   "prices": [
-    {
-      "timestamp": 1480914000,
-      "close": 937.0
-    },
-    {
-      "timestamp": 1481000400,
-      "close": 934.0999755859375
-    },
-    {
-      "timestamp": 1481086800,
-      "close": 941.7000122070312
-    },
-    {
-      "timestamp": 1481173200,
-      "close": 942.4000244140625
-    },
-    {
-      "timestamp": 1481259600,
-      "close": 913.7000122070312
-    },
     {
       "timestamp": 1481518800,
       "close": 932.5
@@ -26110,6 +26105,26 @@
     {
       "timestamp": 1796360400,
       "close": 1351.0999755859375
+    },
+    {
+      "timestamp": 1796619600,
+      "close": 1345.0
+    },
+    {
+      "timestamp": 1796706000,
+      "close": 1329.4000244140625
+    },
+    {
+      "timestamp": 1796792400,
+      "close": 1355.5999755859375
+    },
+    {
+      "timestamp": 1796878800,
+      "close": 1303.199951171875
+    },
+    {
+      "timestamp": 1796965200,
+      "close": 1288.199951171875
     }
   ]
 }

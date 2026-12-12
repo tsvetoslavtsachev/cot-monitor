@@ -7,10 +7,10 @@
     "source_url": "https://publicreporting.cftc.gov/resource/gpe5-46if.json",
     "price_symbol": "^VIX",
     "price_label": "VIX",
-    "record_count": 1028,
+    "record_count": 1029,
     "history_first_date": "2006-08-29",
-    "history_last_date": "2026-12-01",
-    "lookback_weeks": 1028,
+    "history_last_date": "2026-12-08",
+    "lookback_weeks": 1029,
     "cot_source": "data-core"
   },
   "cot": [
@@ -15433,29 +15433,24 @@
       "tertiary_short": 54771.0,
       "tertiary_net": -18506.0,
       "report_family": "tff"
+    },
+    {
+      "date": "2026-12-08",
+      "market_name": "VIX FUTURES - CBOE FUTURES EXCHANGE",
+      "open_interest": 313638.0,
+      "primary_long": 56599.0,
+      "primary_short": 80088.0,
+      "primary_net": -23489.0,
+      "secondary_long": 79080.0,
+      "secondary_short": 42225.0,
+      "secondary_net": 36855.0,
+      "tertiary_long": 33229.0,
+      "tertiary_short": 40043.0,
+      "tertiary_net": -6814.0,
+      "report_family": "tff"
     }
   ],
   "prices": [
-    {
-      "timestamp": 1480924800,
-      "close": 12.140000343322754
-    },
-    {
-      "timestamp": 1481011200,
-      "close": 11.789999961853027
-    },
-    {
-      "timestamp": 1481097600,
-      "close": 12.220000267028809
-    },
-    {
-      "timestamp": 1481184000,
-      "close": 12.640000343322754
-    },
-    {
-      "timestamp": 1481270400,
-      "close": 11.75
-    },
     {
       "timestamp": 1481529600,
       "close": 12.640000343322754
@@ -25503,6 +25498,26 @@
     {
       "timestamp": 1796371200,
       "close": 21.670000076293945
+    },
+    {
+      "timestamp": 1796630400,
+      "close": 23.260000228881836
+    },
+    {
+      "timestamp": 1796716800,
+      "close": 21.829999923706055
+    },
+    {
+      "timestamp": 1796803200,
+      "close": 20.729999542236328
+    },
+    {
+      "timestamp": 1796889600,
+      "close": 26.229999542236328
+    },
+    {
+      "timestamp": 1796976000,
+      "close": 23.25
     }
   ]
 }

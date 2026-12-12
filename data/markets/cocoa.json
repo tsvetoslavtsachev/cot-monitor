@@ -7,10 +7,10 @@
     "source_url": "https://publicreporting.cftc.gov/resource/kh3c-gbw2.json",
     "price_symbol": "CC=F",
     "price_label": "Cocoa Futures",
-    "record_count": 1069,
+    "record_count": 1070,
     "history_first_date": "2006-06-13",
-    "history_last_date": "2026-12-01",
-    "lookback_weeks": 1069,
+    "history_last_date": "2026-12-08",
+    "lookback_weeks": 1070,
     "cot_source": "data-core"
   },
   "cot": [
@@ -16048,29 +16048,24 @@
       "tertiary_short": 9490.0,
       "tertiary_net": 35939.0,
       "report_family": "disaggregated"
+    },
+    {
+      "date": "2026-12-08",
+      "market_name": "COCOA - ICE FUTURES U.S.",
+      "open_interest": 198412.0,
+      "primary_long": 16774.0,
+      "primary_short": 33002.0,
+      "primary_net": -16228.0,
+      "secondary_long": 40730.0,
+      "secondary_short": 61414.0,
+      "secondary_net": -20684.0,
+      "tertiary_long": 46465.0,
+      "tertiary_short": 9353.0,
+      "tertiary_net": 37112.0,
+      "report_family": "disaggregated"
     }
   ],
   "prices": [
-    {
-      "timestamp": 1480914000,
-      "close": 2356.0
-    },
-    {
-      "timestamp": 1481000400,
-      "close": 2347.0
-    },
-    {
-      "timestamp": 1481086800,
-      "close": 2283.0
-    },
-    {
-      "timestamp": 1481173200,
-      "close": 2262.0
-    },
-    {
-      "timestamp": 1481259600,
-      "close": 2163.0
-    },
     {
       "timestamp": 1481518800,
       "close": 2233.0
@@ -26114,6 +26109,26 @@
     {
       "timestamp": 1796360400,
       "close": 5318.0
+    },
+    {
+      "timestamp": 1796619600,
+      "close": 5390.0
+    },
+    {
+      "timestamp": 1796706000,
+      "close": 5387.0
+    },
+    {
+      "timestamp": 1796792400,
+      "close": 5349.0
+    },
+    {
+      "timestamp": 1796878800,
+      "close": 5147.0
+    },
+    {
+      "timestamp": 1796965200,
+      "close": 5109.0
     }
   ]
 }

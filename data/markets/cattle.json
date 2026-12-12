@@ -7,10 +7,10 @@
     "source_url": "https://publicreporting.cftc.gov/resource/kh3c-gbw2.json",
     "price_symbol": "LE=F",
     "price_label": "Live Cattle Futures",
-    "record_count": 1069,
+    "record_count": 1070,
     "history_first_date": "2006-06-13",
-    "history_last_date": "2026-12-01",
-    "lookback_weeks": 1069,
+    "history_last_date": "2026-12-08",
+    "lookback_weeks": 1070,
     "cot_source": "data-core"
   },
   "cot": [
@@ -16048,29 +16048,24 @@
       "tertiary_short": 3460.0,
       "tertiary_net": 61542.0,
       "report_family": "disaggregated"
+    },
+    {
+      "date": "2026-12-08",
+      "market_name": "LIVE CATTLE - CHICAGO MERCANTILE EXCHANGE",
+      "open_interest": 396811.0,
+      "primary_long": 64620.0,
+      "primary_short": 27918.0,
+      "primary_net": 36702.0,
+      "secondary_long": 86783.0,
+      "secondary_short": 168269.0,
+      "secondary_net": -81486.0,
+      "tertiary_long": 64407.0,
+      "tertiary_short": 2187.0,
+      "tertiary_net": 62220.0,
+      "report_family": "disaggregated"
     }
   ],
   "prices": [
-    {
-      "timestamp": 1480914000,
-      "close": 107.82499694824219
-    },
-    {
-      "timestamp": 1481000400,
-      "close": 109.8499984741211
-    },
-    {
-      "timestamp": 1481086800,
-      "close": 109.375
-    },
-    {
-      "timestamp": 1481173200,
-      "close": 109.05000305175781
-    },
-    {
-      "timestamp": 1481259600,
-      "close": 108.7249984741211
-    },
     {
       "timestamp": 1481518800,
       "close": 110.3499984741211
@@ -26110,6 +26105,26 @@
     {
       "timestamp": 1796360400,
       "close": 218.5500030517578
+    },
+    {
+      "timestamp": 1796619600,
+      "close": 219.1750030517578
+    },
+    {
+      "timestamp": 1796706000,
+      "close": 217.3249969482422
+    },
+    {
+      "timestamp": 1796792400,
+      "close": 217.1750030517578
+    },
+    {
+      "timestamp": 1796878800,
+      "close": 218.0
+    },
+    {
+      "timestamp": 1796965200,
+      "close": 216.27499389648438
     }
   ]
 }

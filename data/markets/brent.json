@@ -7,10 +7,10 @@
     "source_url": "https://publicreporting.cftc.gov/resource/kh3c-gbw2.json",
     "price_symbol": "BZ=F",
     "price_label": "Brent Futures",
-    "record_count": 252,
+    "record_count": 253,
     "history_first_date": "2022-02-08",
-    "history_last_date": "2026-12-01",
-    "lookback_weeks": 252,
+    "history_last_date": "2026-12-08",
+    "lookback_weeks": 253,
     "cot_source": "data-core"
   },
   "cot": [
@@ -3793,29 +3793,24 @@
       "tertiary_short": 8.0,
       "tertiary_net": 69506.0,
       "report_family": "disaggregated"
+    },
+    {
+      "date": "2026-12-08",
+      "market_name": "BRENT LAST DAY - NEW YORK MERCANTILE EXCHANGE",
+      "open_interest": 242995.0,
+      "primary_long": 2744.0,
+      "primary_short": 1602.0,
+      "primary_net": 1142.0,
+      "secondary_long": 21804.0,
+      "secondary_short": 55689.0,
+      "secondary_net": -33885.0,
+      "tertiary_long": 68815.0,
+      "tertiary_short": 4.0,
+      "tertiary_net": 68811.0,
+      "report_family": "disaggregated"
     }
   ],
   "prices": [
-    {
-      "timestamp": 1480914000,
-      "close": 54.939998626708984
-    },
-    {
-      "timestamp": 1481000400,
-      "close": 53.93000030517578
-    },
-    {
-      "timestamp": 1481086800,
-      "close": 53.0
-    },
-    {
-      "timestamp": 1481173200,
-      "close": 53.88999938964844
-    },
-    {
-      "timestamp": 1481259600,
-      "close": 54.33000183105469
-    },
     {
       "timestamp": 1481518800,
       "close": 55.689998626708984
@@ -13863,6 +13858,26 @@
     {
       "timestamp": 1796360400,
       "close": 91.62999725341797
+    },
+    {
+      "timestamp": 1796619600,
+      "close": 89.88999938964844
+    },
+    {
+      "timestamp": 1796706000,
+      "close": 90.75
+    },
+    {
+      "timestamp": 1796792400,
+      "close": 89.69999694824219
+    },
+    {
+      "timestamp": 1796878800,
+      "close": 90.18000030517578
+    },
+    {
+      "timestamp": 1796965200,
+      "close": 84.7699966430664
     }
   ]
 }

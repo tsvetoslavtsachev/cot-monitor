@@ -7,10 +7,10 @@
     "source_url": "https://publicreporting.cftc.gov/resource/kh3c-gbw2.json",
     "price_symbol": "KC=F",
     "price_label": "Coffee Futures",
-    "record_count": 1069,
+    "record_count": 1070,
     "history_first_date": "2006-06-13",
-    "history_last_date": "2026-12-01",
-    "lookback_weeks": 1069,
+    "history_last_date": "2026-12-08",
+    "lookback_weeks": 1070,
     "cot_source": "data-core"
   },
   "cot": [
@@ -16048,29 +16048,24 @@
       "tertiary_short": 17085.0,
       "tertiary_net": 10896.0,
       "report_family": "disaggregated"
+    },
+    {
+      "date": "2026-12-08",
+      "market_name": "COFFEE C - ICE FUTURES U.S.",
+      "open_interest": 170580.0,
+      "primary_long": 26091.0,
+      "primary_short": 24390.0,
+      "primary_net": 1701.0,
+      "secondary_long": 38387.0,
+      "secondary_short": 51647.0,
+      "secondary_net": -13260.0,
+      "tertiary_long": 27528.0,
+      "tertiary_short": 17063.0,
+      "tertiary_net": 10465.0,
+      "report_family": "disaggregated"
     }
   ],
   "prices": [
-    {
-      "timestamp": 1480914000,
-      "close": 140.1999969482422
-    },
-    {
-      "timestamp": 1481000400,
-      "close": 137.9499969482422
-    },
-    {
-      "timestamp": 1481086800,
-      "close": 137.89999389648438
-    },
-    {
-      "timestamp": 1481173200,
-      "close": 137.60000610351562
-    },
-    {
-      "timestamp": 1481259600,
-      "close": 135.5500030517578
-    },
     {
       "timestamp": 1481518800,
       "close": 138.0500030517578
@@ -26118,6 +26113,26 @@
     {
       "timestamp": 1796360400,
       "close": 271.95001220703125
+    },
+    {
+      "timestamp": 1796619600,
+      "close": 273.1000061035156
+    },
+    {
+      "timestamp": 1796706000,
+      "close": 273.6499938964844
+    },
+    {
+      "timestamp": 1796792400,
+      "close": 278.75
+    },
+    {
+      "timestamp": 1796878800,
+      "close": 279.54998779296875
+    },
+    {
+      "timestamp": 1796965200,
+      "close": 277.20001220703125
     }
   ]
 }

@@ -7,10 +7,10 @@
     "source_url": "https://publicreporting.cftc.gov/resource/kh3c-gbw2.json",
     "price_symbol": "CL=F",
     "price_label": "WTI Futures",
-    "record_count": 1069,
+    "record_count": 1070,
     "history_first_date": "2006-06-13",
-    "history_last_date": "2026-12-01",
-    "lookback_weeks": 1069,
+    "history_last_date": "2026-12-08",
+    "lookback_weeks": 1070,
     "cot_source": "data-core"
   },
   "cot": [
@@ -16048,29 +16048,24 @@
       "tertiary_short": 668376.0,
       "tertiary_net": -540047.0,
       "report_family": "disaggregated"
+    },
+    {
+      "date": "2026-12-08",
+      "market_name": "WTI-PHYSICAL - NEW YORK MERCANTILE EXCHANGE",
+      "open_interest": 2352514.0,
+      "primary_long": 146451.0,
+      "primary_short": 102034.0,
+      "primary_net": 44417.0,
+      "secondary_long": 689921.0,
+      "secondary_short": 302716.0,
+      "secondary_net": 387205.0,
+      "tertiary_long": 129886.0,
+      "tertiary_short": 667587.0,
+      "tertiary_net": -537701.0,
+      "report_family": "disaggregated"
     }
   ],
   "prices": [
-    {
-      "timestamp": 1480914000,
-      "close": 51.790000915527344
-    },
-    {
-      "timestamp": 1481000400,
-      "close": 50.93000030517578
-    },
-    {
-      "timestamp": 1481086800,
-      "close": 49.77000045776367
-    },
-    {
-      "timestamp": 1481173200,
-      "close": 50.84000015258789
-    },
-    {
-      "timestamp": 1481259600,
-      "close": 51.5
-    },
     {
       "timestamp": 1481518800,
       "close": 52.83000183105469
@@ -26114,6 +26109,26 @@
     {
       "timestamp": 1796360400,
       "close": 83.1500015258789
+    },
+    {
+      "timestamp": 1796619600,
+      "close": 81.58999633789062
+    },
+    {
+      "timestamp": 1796706000,
+      "close": 82.29000091552734
+    },
+    {
+      "timestamp": 1796792400,
+      "close": 82.01000213623047
+    },
+    {
+      "timestamp": 1796878800,
+      "close": 81.91000366210938
+    },
+    {
+      "timestamp": 1796965200,
+      "close": 77.19999694824219
     }
   ]
 }

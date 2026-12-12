@@ -7,10 +7,10 @@
     "source_url": "https://publicreporting.cftc.gov/resource/kh3c-gbw2.json",
     "price_symbol": "SB=F",
     "price_label": "Sugar Futures",
-    "record_count": 1069,
+    "record_count": 1070,
     "history_first_date": "2006-06-13",
-    "history_last_date": "2026-12-01",
-    "lookback_weeks": 1069,
+    "history_last_date": "2026-12-08",
+    "lookback_weeks": 1070,
     "cot_source": "data-core"
   },
   "cot": [
@@ -16048,29 +16048,24 @@
       "tertiary_short": 170514.0,
       "tertiary_net": 82265.0,
       "report_family": "disaggregated"
+    },
+    {
+      "date": "2026-12-08",
+      "market_name": "SUGAR NO. 11 - ICE FUTURES U.S.",
+      "open_interest": 1391782.0,
+      "primary_long": 214406.0,
+      "primary_short": 78422.0,
+      "primary_net": 135984.0,
+      "secondary_long": 295269.0,
+      "secondary_short": 560086.0,
+      "secondary_net": -264817.0,
+      "tertiary_long": 250805.0,
+      "tertiary_short": 160246.0,
+      "tertiary_net": 90559.0,
+      "report_family": "disaggregated"
     }
   ],
   "prices": [
-    {
-      "timestamp": 1480914000,
-      "close": 18.940000534057617
-    },
-    {
-      "timestamp": 1481000400,
-      "close": 19.510000228881836
-    },
-    {
-      "timestamp": 1481086800,
-      "close": 19.6299991607666
-    },
-    {
-      "timestamp": 1481173200,
-      "close": 19.450000762939453
-    },
-    {
-      "timestamp": 1481259600,
-      "close": 19.239999771118164
-    },
     {
       "timestamp": 1481518800,
       "close": 19.25
@@ -26118,6 +26113,26 @@
     {
       "timestamp": 1796360400,
       "close": 18.079999923706055
+    },
+    {
+      "timestamp": 1796619600,
+      "close": 17.6200008392334
+    },
+    {
+      "timestamp": 1796706000,
+      "close": 17.579999923706055
+    },
+    {
+      "timestamp": 1796792400,
+      "close": 17.700000762939453
+    },
+    {
+      "timestamp": 1796878800,
+      "close": 17.450000762939453
+    },
+    {
+      "timestamp": 1796965200,
+      "close": 17.56999969482422
     }
   ]
 }

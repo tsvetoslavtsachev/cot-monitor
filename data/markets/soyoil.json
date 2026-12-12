@@ -7,10 +7,10 @@
     "source_url": "https://publicreporting.cftc.gov/resource/kh3c-gbw2.json",
     "price_symbol": "ZL=F",
     "price_label": "Soybean Oil Futures",
-    "record_count": 1069,
+    "record_count": 1070,
     "history_first_date": "2006-06-13",
-    "history_last_date": "2026-12-01",
-    "lookback_weeks": 1069,
+    "history_last_date": "2026-12-08",
+    "lookback_weeks": 1070,
     "cot_source": "data-core"
   },
   "cot": [
@@ -16048,29 +16048,24 @@
       "tertiary_short": 5088.0,
       "tertiary_net": 93067.0,
       "report_family": "disaggregated"
+    },
+    {
+      "date": "2026-12-08",
+      "market_name": "SOYBEAN OIL - CHICAGO BOARD OF TRADE",
+      "open_interest": 669286.0,
+      "primary_long": 85097.0,
+      "primary_short": 85869.0,
+      "primary_net": -772.0,
+      "secondary_long": 199306.0,
+      "secondary_short": 304433.0,
+      "secondary_net": -105127.0,
+      "tertiary_long": 99979.0,
+      "tertiary_short": 4913.0,
+      "tertiary_net": 95066.0,
+      "report_family": "disaggregated"
     }
   ],
   "prices": [
-    {
-      "timestamp": 1480914000,
-      "close": 37.4900016784668
-    },
-    {
-      "timestamp": 1481000400,
-      "close": 37.619998931884766
-    },
-    {
-      "timestamp": 1481086800,
-      "close": 37.720001220703125
-    },
-    {
-      "timestamp": 1481173200,
-      "close": 37.04999923706055
-    },
-    {
-      "timestamp": 1481259600,
-      "close": 36.7400016784668
-    },
     {
       "timestamp": 1481518800,
       "close": 36.7599983215332
@@ -26110,6 +26105,26 @@
     {
       "timestamp": 1796360400,
       "close": 59.290000915527344
+    },
+    {
+      "timestamp": 1796619600,
+      "close": 57.31999969482422
+    },
+    {
+      "timestamp": 1796706000,
+      "close": 57.88999938964844
+    },
+    {
+      "timestamp": 1796792400,
+      "close": 57.63999938964844
+    },
+    {
+      "timestamp": 1796878800,
+      "close": 58.150001525878906
+    },
+    {
+      "timestamp": 1796965200,
+      "close": 56.52000045776367
     }
   ]
 }
