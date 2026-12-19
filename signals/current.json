@@ -2,9 +2,9 @@
   "module": "cot-cta",
   "schema_version": "0.1",
   "as_of": "2026-12-16",
-  "generated_at": "2026-12-19T08:48:36.218509Z",
+  "generated_at": "2026-12-19T12:35:39.656249Z",
   "state": "Divergence",
-  "score": null,
+  "score": -0.535,
   "scale": [
     -1,
     1
@@ -12,7 +12,7 @@
   "confidence": null,
   "falsified": false,
   "persistence": null,
-  "notes": "E-mini S&P 500: позициониране „Divergence“, CTA ансамбъл n/a (n/a), персентил на нетната позиция 79; COT към 2026-12-16.",
+  "notes": "E-mini S&P 500: позициониране „Divergence“, CTA ансамбъл -0,54 (net short), персентил на нетната позиция 79; COT към 2026-12-16.",
   "release_status": "current",
   "expected_cot_date": "2026-12-15",
   "pending_reason": null,
@@ -20,11 +20,11 @@
   "market": "sp500",
   "title": "E-mini S&P 500",
   "cot_date": "2026-12-16",
-  "cta_ensemble_direction": null,
+  "cta_ensemble_direction": "net short",
   "percentile": 79.29,
   "zscore": 0.727,
   "cftc_primary_net_contracts": -176284.0,
-  "price_change_4w_pct": null,
+  "price_change_4w_pct": -3.4,
   "crowded_longs": [
     "Cotton",
     "Soybean Meal",
@@ -37,9 +37,9 @@
     "UST 5Y Note",
     "Platinum",
     "Corn",
+    "Silver",
     "WTI Crude",
-    "Cocoa",
-    "Silver"
+    "Cocoa"
   ],
   "divergence_count": 16
 }

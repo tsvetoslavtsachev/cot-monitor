@@ -16095,5 +16095,10 @@
       "report_family": "disaggregated"
     }
   ],
-  "prices": []
+  "prices": [
+    {
+      "timestamp": 1797618586,
+      "close": 5658.0
+    }
+  ]
 }
