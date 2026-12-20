@@ -23,6 +23,7 @@ from typing import Dict, List, Any, Optional
 
 import requests
 
+import fx_close
 from input_guard import InputError, check_response_text, validate_rows  # noqa: F401
 from release_status import release_status
 
@@ -44,6 +45,7 @@ except Exception as _exc:  # pragma: no cover - environment-dependent
 BASE_TFF = "https://publicreporting.cftc.gov/resource/gpe5-46if.json"
 BASE_DISAGG = "https://publicreporting.cftc.gov/resource/kh3c-gbw2.json"
 YAHOO_CHART = "https://query1.finance.yahoo.com/v8/finance/chart/{symbol}?range=10y&interval=1d"
+YAHOO_HOURLY = "https://query1.finance.yahoo.com/v8/finance/chart/{symbol}?range=730d&interval=1h"
 # LOOKBACK = how many weeks of newly-fetched data we keep when API returns more.
 # MAX_HISTORY = upper cap for the persisted JSON (lets the cache accumulate
 # beyond what the API exposes per request, but bounds file size).
@@ -481,9 +483,19 @@ def fetch_json(url: str, params: Optional[Dict[str, Any]] = None) -> Any:
     return response.json()
 
 
+def fetch_fx_hourly(symbol: str) -> Any:
+    try:
+        return fetch_json(YAHOO_HOURLY.format(symbol=symbol))
+    except Exception as exc:
+        print(f"  [{symbol}] няма часови цени ({exc}); затварянето е отварянето на следващия ден")
+        return None
+
+
 def fetch_price_series(symbol: str) -> List[Dict[str, Any]]:
     try:
         payload = fetch_json(YAHOO_CHART.format(symbol=symbol))
+        if fx_close.is_fx(symbol):      # дневният Close на =X е началото на деня (fx_close.py)
+            return fx_close.true_closes(payload, fetch_fx_hourly(symbol))
         result = payload["chart"]["result"][0]
         timestamps = result.get("timestamp", [])
         quote = result.get("indicators", {}).get("quote", [{}])[0]
