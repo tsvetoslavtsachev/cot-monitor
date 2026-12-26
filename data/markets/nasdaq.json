@@ -7,10 +7,10 @@
     "source_url": "https://publicreporting.cftc.gov/resource/gpe5-46if.json",
     "price_symbol": "NQ=F",
     "price_label": "Nasdaq 100",
-    "record_count": 1072,
+    "record_count": 1073,
     "history_first_date": "2006-06-13",
-    "history_last_date": "2026-12-16",
-    "lookback_weeks": 1072,
+    "history_last_date": "2026-12-21",
+    "lookback_weeks": 1073,
     "cot_source": "data-core"
   },
   "cot": [
@@ -16093,25 +16093,24 @@
       "tertiary_short": 143570.0,
       "tertiary_net": -92641.0,
       "report_family": "tff"
+    },
+    {
+      "date": "2026-12-21",
+      "market_name": "NASDAQ MINI - CHICAGO MERCANTILE EXCHANGE",
+      "open_interest": 259330.0,
+      "primary_long": 48354.0,
+      "primary_short": 58311.0,
+      "primary_net": -9957.0,
+      "secondary_long": 108689.0,
+      "secondary_short": 35888.0,
+      "secondary_net": 72801.0,
+      "tertiary_long": 37784.0,
+      "tertiary_short": 105147.0,
+      "tertiary_net": -67363.0,
+      "report_family": "tff"
     }
   ],
   "prices": [
-    {
-      "timestamp": 1482210000,
-      "close": 4956.0
-    },
-    {
-      "timestamp": 1482296400,
-      "close": 4949.5
-    },
-    {
-      "timestamp": 1482382800,
-      "close": 4936.5
-    },
-    {
-      "timestamp": 1482469200,
-      "close": 4942.25
-    },
     {
       "timestamp": 1482814800,
       "close": 4961.25
@@ -26158,7 +26157,23 @@
     },
     {
       "timestamp": 1797570000,
-      "close": 28118.25
+      "close": 27370.6796875
+    },
+    {
+      "timestamp": 1797829200,
+      "close": 28177.5
+    },
+    {
+      "timestamp": 1797915600,
+      "close": 27814.5
+    },
+    {
+      "timestamp": 1798002000,
+      "close": 28142.5
+    },
+    {
+      "timestamp": 1798122600,
+      "close": 28272.5
     }
   ]
 }

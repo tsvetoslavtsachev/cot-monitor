@@ -7,10 +7,10 @@
     "source_url": "https://publicreporting.cftc.gov/resource/kh3c-gbw2.json",
     "price_symbol": "NG=F",
     "price_label": "Natural Gas Futures",
-    "record_count": 1072,
+    "record_count": 1073,
     "history_first_date": "2006-06-13",
-    "history_last_date": "2026-12-16",
-    "lookback_weeks": 1072,
+    "history_last_date": "2026-12-21",
+    "lookback_weeks": 1073,
     "cot_source": "data-core"
   },
   "cot": [
@@ -16093,25 +16093,24 @@
       "tertiary_short": 26812.0,
       "tertiary_net": 203996.0,
       "report_family": "disaggregated"
+    },
+    {
+      "date": "2026-12-21",
+      "market_name": "NAT GAS NYME - NEW YORK MERCANTILE EXCHANGE",
+      "open_interest": 1514543.0,
+      "primary_long": 157379.0,
+      "primary_short": 368073.0,
+      "primary_net": -210694.0,
+      "secondary_long": 213071.0,
+      "secondary_short": 184333.0,
+      "secondary_net": 28738.0,
+      "tertiary_long": 226513.0,
+      "tertiary_short": 24769.0,
+      "tertiary_net": 201744.0,
+      "report_family": "disaggregated"
     }
   ],
   "prices": [
-    {
-      "timestamp": 1482210000,
-      "close": 3.263000011444092
-    },
-    {
-      "timestamp": 1482296400,
-      "close": 3.5420000553131104
-    },
-    {
-      "timestamp": 1482382800,
-      "close": 3.5380001068115234
-    },
-    {
-      "timestamp": 1482469200,
-      "close": 3.6619999408721924
-    },
     {
       "timestamp": 1482814800,
       "close": 3.760999917984009
@@ -26159,6 +26158,22 @@
     {
       "timestamp": 1797570000,
       "close": 3.571000099182129
+    },
+    {
+      "timestamp": 1797829200,
+      "close": 3.499000072479248
+    },
+    {
+      "timestamp": 1797915600,
+      "close": 3.5789999961853027
+    },
+    {
+      "timestamp": 1798002000,
+      "close": 3.5429999828338623
+    },
+    {
+      "timestamp": 1798122600,
+      "close": 3.444000005722046
     }
   ]
 }

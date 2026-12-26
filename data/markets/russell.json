@@ -7,10 +7,10 @@
     "source_url": "https://publicreporting.cftc.gov/resource/gpe5-46if.json",
     "price_symbol": "RTY=F",
     "price_label": "Russell 2000",
-    "record_count": 608,
+    "record_count": 609,
     "history_first_date": "2006-06-13",
-    "history_last_date": "2026-12-16",
-    "lookback_weeks": 608,
+    "history_last_date": "2026-12-21",
+    "lookback_weeks": 609,
     "cot_source": "data-core"
   },
   "cot": [
@@ -9132,6 +9132,21 @@
       "tertiary_long": 115902.0,
       "tertiary_short": 117170.0,
       "tertiary_net": -1268.0,
+      "report_family": "tff"
+    },
+    {
+      "date": "2026-12-21",
+      "market_name": "RUSSELL E-MINI - CHICAGO MERCANTILE EXCHANGE",
+      "open_interest": 391612.0,
+      "primary_long": 112098.0,
+      "primary_short": 138327.0,
+      "primary_net": -26229.0,
+      "secondary_long": 126895.0,
+      "secondary_short": 112342.0,
+      "secondary_net": 14553.0,
+      "tertiary_long": 78858.0,
+      "tertiary_short": 61389.0,
+      "tertiary_net": 17469.0,
       "report_family": "tff"
     }
   ],
@@ -18650,7 +18665,23 @@
     },
     {
       "timestamp": 1797570000,
-      "close": 2707.39990234375
+      "close": 2651.1298828125
+    },
+    {
+      "timestamp": 1797829200,
+      "close": 2717.10009765625
+    },
+    {
+      "timestamp": 1797915600,
+      "close": 2696.800048828125
+    },
+    {
+      "timestamp": 1798002000,
+      "close": 2709.10009765625
+    },
+    {
+      "timestamp": 1798122600,
+      "close": 2719.5
     }
   ]
 }

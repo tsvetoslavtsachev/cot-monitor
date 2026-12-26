@@ -1,10 +1,10 @@
 {
   "module": "cot-cta",
   "schema_version": "0.1",
-  "as_of": "2026-12-16",
-  "generated_at": "2026-12-20T16:16:09.403852Z",
+  "as_of": "2026-12-21",
+  "generated_at": "2026-12-26T06:04:02.221487Z",
   "state": "Divergence",
-  "score": -0.535,
+  "score": 0.0211,
   "scale": [
     -1,
     1
@@ -12,34 +12,31 @@
   "confidence": null,
   "falsified": false,
   "persistence": null,
-  "notes": "E-mini S&P 500: позициониране „Divergence“, CTA ансамбъл -0,54 (net short), персентил на нетната позиция 79; COT към 2026-12-16.",
-  "release_status": "current",
-  "expected_cot_date": "2026-12-15",
-  "pending_reason": null,
+  "notes": "Отчетът за 2026-12-22 още го няма; показан е последният наличен (2026-12-21). E-mini S&P 500: позициониране „Divergence“, CTA ансамбъл +0,02 (mixed / transitioning), персентил на нетната позиция 27; COT към 2026-12-21.",
+  "release_status": "pending",
+  "expected_cot_date": "2026-12-22",
+  "pending_reason": "отчетът за 2026-12-22 още го няма (последен наличен: 2026-12-21)",
   "source_url": "https://tsvetoslavtsachev.github.io/cot-monitor/",
   "market": "sp500",
   "title": "E-mini S&P 500",
-  "cot_date": "2026-12-16",
-  "cta_ensemble_direction": "net short",
-  "percentile": 79.29,
-  "zscore": 0.727,
-  "cftc_primary_net_contracts": -176284.0,
-  "price_change_4w_pct": -3.4,
+  "cot_date": "2026-12-21",
+  "cta_ensemble_direction": "mixed / transitioning",
+  "percentile": 26.84,
+  "zscore": -0.6475,
+  "cftc_primary_net_contracts": -376183.0,
+  "price_change_4w_pct": -0.01,
   "crowded_longs": [
-    "Cotton",
-    "Soybean Meal",
-    "RBOB Gasoline"
+    "RBOB Gasoline",
+    "Cotton"
   ],
   "crowded_shorts": [
-    "Palladium",
-    "Ultra UST 10Y",
-    "Wheat (SRW)",
-    "UST 5Y Note",
+    "UST 10Y Note",
     "Platinum",
+    "Ultra UST 10Y",
+    "UST 5Y Note",
     "Corn",
     "Silver",
-    "WTI Crude",
-    "Cocoa"
+    "WTI Crude"
   ],
   "divergence_count": 16
 }

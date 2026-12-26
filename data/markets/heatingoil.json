@@ -7,10 +7,10 @@
     "source_url": "https://publicreporting.cftc.gov/resource/kh3c-gbw2.json",
     "price_symbol": "HO=F",
     "price_label": "Heating Oil Futures",
-    "record_count": 1072,
+    "record_count": 1073,
     "history_first_date": "2006-06-13",
-    "history_last_date": "2026-12-16",
-    "lookback_weeks": 1072,
+    "history_last_date": "2026-12-21",
+    "lookback_weeks": 1073,
     "cot_source": "data-core"
   },
   "cot": [
@@ -16093,25 +16093,24 @@
       "tertiary_short": 5295.0,
       "tertiary_net": 58379.0,
       "report_family": "disaggregated"
+    },
+    {
+      "date": "2026-12-21",
+      "market_name": "NY HARBOR ULSD - NEW YORK MERCANTILE EXCHANGE",
+      "open_interest": 289861.0,
+      "primary_long": 28666.0,
+      "primary_short": 24740.0,
+      "primary_net": 3926.0,
+      "secondary_long": 67359.0,
+      "secondary_short": 139268.0,
+      "secondary_net": -71909.0,
+      "tertiary_long": 63938.0,
+      "tertiary_short": 6313.0,
+      "tertiary_net": 57625.0,
+      "report_family": "disaggregated"
     }
   ],
   "prices": [
-    {
-      "timestamp": 1482210000,
-      "close": 1.6687999963760376
-    },
-    {
-      "timestamp": 1482296400,
-      "close": 1.6401000022888184
-    },
-    {
-      "timestamp": 1482382800,
-      "close": 1.6607999801635742
-    },
-    {
-      "timestamp": 1482469200,
-      "close": 1.6627999544143677
-    },
     {
       "timestamp": 1482814800,
       "close": 1.6993999481201172
@@ -26158,7 +26157,23 @@
     },
     {
       "timestamp": 1797570000,
-      "close": 3.335400104522705
+      "close": 3.3315999507904053
+    },
+    {
+      "timestamp": 1797829200,
+      "close": 3.324199914932251
+    },
+    {
+      "timestamp": 1797915600,
+      "close": 3.421299934387207
+    },
+    {
+      "timestamp": 1798002000,
+      "close": 3.2864999771118164
+    },
+    {
+      "timestamp": 1798122600,
+      "close": 3.1600000858306885
     }
   ]
 }

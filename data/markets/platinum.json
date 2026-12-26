@@ -7,10 +7,10 @@
     "source_url": "https://publicreporting.cftc.gov/resource/kh3c-gbw2.json",
     "price_symbol": "PL=F",
     "price_label": "Platinum Futures",
-    "record_count": 1072,
+    "record_count": 1073,
     "history_first_date": "2006-06-13",
-    "history_last_date": "2026-12-16",
-    "lookback_weeks": 1072,
+    "history_last_date": "2026-12-21",
+    "lookback_weeks": 1073,
     "cot_source": "data-core"
   },
   "cot": [
@@ -16093,25 +16093,24 @@
       "tertiary_short": 22019.0,
       "tertiary_net": -3461.0,
       "report_family": "disaggregated"
+    },
+    {
+      "date": "2026-12-21",
+      "market_name": "PLATINUM - NEW YORK MERCANTILE EXCHANGE",
+      "open_interest": 96616.0,
+      "primary_long": 19557.0,
+      "primary_short": 28265.0,
+      "primary_net": -8708.0,
+      "secondary_long": 9742.0,
+      "secondary_short": 10234.0,
+      "secondary_net": -492.0,
+      "tertiary_long": 18619.0,
+      "tertiary_short": 21965.0,
+      "tertiary_net": -3346.0,
+      "report_family": "disaggregated"
     }
   ],
   "prices": [
-    {
-      "timestamp": 1482210000,
-      "close": 922.9000244140625
-    },
-    {
-      "timestamp": 1482296400,
-      "close": 913.2999877929688
-    },
-    {
-      "timestamp": 1482382800,
-      "close": 906.4000244140625
-    },
-    {
-      "timestamp": 1482469200,
-      "close": 892.4000244140625
-    },
     {
       "timestamp": 1482814800,
       "close": 903.2999877929688
@@ -26150,7 +26149,23 @@
     },
     {
       "timestamp": 1797570000,
-      "close": 1320.5999755859375
+      "close": 1321.0999755859375
+    },
+    {
+      "timestamp": 1797829200,
+      "close": 1316.199951171875
+    },
+    {
+      "timestamp": 1797915600,
+      "close": 1304.0
+    },
+    {
+      "timestamp": 1798002000,
+      "close": 1343.9000244140625
+    },
+    {
+      "timestamp": 1798122600,
+      "close": 1378.9000244140625
     }
   ]
 }

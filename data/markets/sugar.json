@@ -7,10 +7,10 @@
     "source_url": "https://publicreporting.cftc.gov/resource/kh3c-gbw2.json",
     "price_symbol": "SB=F",
     "price_label": "Sugar Futures",
-    "record_count": 1072,
+    "record_count": 1073,
     "history_first_date": "2006-06-13",
-    "history_last_date": "2026-12-16",
-    "lookback_weeks": 1072,
+    "history_last_date": "2026-12-21",
+    "lookback_weeks": 1073,
     "cot_source": "data-core"
   },
   "cot": [
@@ -16093,25 +16093,24 @@
       "tertiary_short": 157012.0,
       "tertiary_net": 80900.0,
       "report_family": "disaggregated"
+    },
+    {
+      "date": "2026-12-21",
+      "market_name": "SUGAR NO. 11 - ICE FUTURES U.S.",
+      "open_interest": 1349177.0,
+      "primary_long": 203254.0,
+      "primary_short": 79227.0,
+      "primary_net": 124027.0,
+      "secondary_long": 303086.0,
+      "secondary_short": 547206.0,
+      "secondary_net": -244120.0,
+      "tertiary_long": 229923.0,
+      "tertiary_short": 152394.0,
+      "tertiary_net": 77529.0,
+      "report_family": "disaggregated"
     }
   ],
   "prices": [
-    {
-      "timestamp": 1482210000,
-      "close": 18.25
-    },
-    {
-      "timestamp": 1482296400,
-      "close": 18.200000762939453
-    },
-    {
-      "timestamp": 1482382800,
-      "close": 18.15999984741211
-    },
-    {
-      "timestamp": 1482469200,
-      "close": 18.149999618530273
-    },
     {
       "timestamp": 1482814800,
       "close": 18.540000915527344
@@ -26158,7 +26157,23 @@
     },
     {
       "timestamp": 1797570000,
-      "close": 17.760000228881836
+      "close": 17.75
+    },
+    {
+      "timestamp": 1797829200,
+      "close": 17.559999465942383
+    },
+    {
+      "timestamp": 1797915600,
+      "close": 17.420000076293945
+    },
+    {
+      "timestamp": 1798002000,
+      "close": 17.670000076293945
+    },
+    {
+      "timestamp": 1798122600,
+      "close": 17.5
     }
   ]
 }

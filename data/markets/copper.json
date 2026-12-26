@@ -7,10 +7,10 @@
     "source_url": "https://publicreporting.cftc.gov/resource/kh3c-gbw2.json",
     "price_symbol": "HG=F",
     "price_label": "Copper Futures",
-    "record_count": 1072,
+    "record_count": 1073,
     "history_first_date": "2006-06-13",
-    "history_last_date": "2026-12-16",
-    "lookback_weeks": 1072,
+    "history_last_date": "2026-12-21",
+    "lookback_weeks": 1073,
     "cot_source": "data-core"
   },
   "cot": [
@@ -16093,25 +16093,24 @@
       "tertiary_short": 48400.0,
       "tertiary_net": 5728.0,
       "report_family": "disaggregated"
+    },
+    {
+      "date": "2026-12-21",
+      "market_name": "COPPER- #1 - COMMODITY EXCHANGE INC.",
+      "open_interest": 318989.0,
+      "primary_long": 50002.0,
+      "primary_short": 25456.0,
+      "primary_net": 24546.0,
+      "secondary_long": 69832.0,
+      "secondary_short": 87807.0,
+      "secondary_net": -17975.0,
+      "tertiary_long": 54033.0,
+      "tertiary_short": 49318.0,
+      "tertiary_net": 4715.0,
+      "report_family": "disaggregated"
     }
   ],
   "prices": [
-    {
-      "timestamp": 1482210000,
-      "close": 2.499500036239624
-    },
-    {
-      "timestamp": 1482296400,
-      "close": 2.491499900817871
-    },
-    {
-      "timestamp": 1482382800,
-      "close": 2.494499921798706
-    },
-    {
-      "timestamp": 1482469200,
-      "close": 2.4725000858306885
-    },
     {
       "timestamp": 1482814800,
       "close": 2.507999897003174
@@ -26154,7 +26153,23 @@
     },
     {
       "timestamp": 1797570000,
-      "close": 5.449999809265137
+      "close": 5.382999897003174
+    },
+    {
+      "timestamp": 1797829200,
+      "close": 5.415999889373779
+    },
+    {
+      "timestamp": 1797915600,
+      "close": 5.388500213623047
+    },
+    {
+      "timestamp": 1798002000,
+      "close": 5.410999774932861
+    },
+    {
+      "timestamp": 1798122600,
+      "close": 5.454999923706055
     }
   ]
 }

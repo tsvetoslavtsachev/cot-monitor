@@ -7,10 +7,10 @@
     "source_url": "https://publicreporting.cftc.gov/resource/kh3c-gbw2.json",
     "price_symbol": "CT=F",
     "price_label": "Cotton Futures",
-    "record_count": 1072,
+    "record_count": 1073,
     "history_first_date": "2006-06-13",
-    "history_last_date": "2026-12-16",
-    "lookback_weeks": 1072,
+    "history_last_date": "2026-12-21",
+    "lookback_weeks": 1073,
     "cot_source": "data-core"
   },
   "cot": [
@@ -16093,25 +16093,24 @@
       "tertiary_short": 34190.0,
       "tertiary_net": 44168.0,
       "report_family": "disaggregated"
+    },
+    {
+      "date": "2026-12-21",
+      "market_name": "COTTON NO. 2 - ICE FUTURES U.S.",
+      "open_interest": 461293.0,
+      "primary_long": 97455.0,
+      "primary_short": 9716.0,
+      "primary_net": 87739.0,
+      "secondary_long": 81317.0,
+      "secondary_short": 227182.0,
+      "secondary_net": -145865.0,
+      "tertiary_long": 77722.0,
+      "tertiary_short": 32756.0,
+      "tertiary_net": 44966.0,
+      "report_family": "disaggregated"
     }
   ],
   "prices": [
-    {
-      "timestamp": 1482210000,
-      "close": 69.33999633789062
-    },
-    {
-      "timestamp": 1482296400,
-      "close": 70.12999725341797
-    },
-    {
-      "timestamp": 1482382800,
-      "close": 70.19999694824219
-    },
-    {
-      "timestamp": 1482469200,
-      "close": 69.87000274658203
-    },
     {
       "timestamp": 1482814800,
       "close": 69.73999786376953
@@ -26158,7 +26157,23 @@
     },
     {
       "timestamp": 1797570000,
-      "close": 91.80999755859375
+      "close": 91.81999969482422
+    },
+    {
+      "timestamp": 1797829200,
+      "close": 89.5999984741211
+    },
+    {
+      "timestamp": 1797915600,
+      "close": 90.0999984741211
+    },
+    {
+      "timestamp": 1798002000,
+      "close": 89.44999694824219
+    },
+    {
+      "timestamp": 1798122600,
+      "close": 88.19000244140625
     }
   ]
 }

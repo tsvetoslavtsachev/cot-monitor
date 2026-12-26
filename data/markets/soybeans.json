@@ -7,10 +7,10 @@
     "source_url": "https://publicreporting.cftc.gov/resource/kh3c-gbw2.json",
     "price_symbol": "ZS=F",
     "price_label": "Soybeans Futures",
-    "record_count": 1072,
+    "record_count": 1073,
     "history_first_date": "2006-06-13",
-    "history_last_date": "2026-12-16",
-    "lookback_weeks": 1072,
+    "history_last_date": "2026-12-21",
+    "lookback_weeks": 1073,
     "cot_source": "data-core"
   },
   "cot": [
@@ -16093,25 +16093,24 @@
       "tertiary_short": 48509.0,
       "tertiary_net": 92596.0,
       "report_family": "disaggregated"
+    },
+    {
+      "date": "2026-12-21",
+      "market_name": "SOYBEANS - CHICAGO BOARD OF TRADE",
+      "open_interest": 1189606.0,
+      "primary_long": 156426.0,
+      "primary_short": 34181.0,
+      "primary_net": 122245.0,
+      "secondary_long": 387302.0,
+      "secondary_short": 586513.0,
+      "secondary_net": -199211.0,
+      "tertiary_long": 140170.0,
+      "tertiary_short": 58231.0,
+      "tertiary_net": 81939.0,
+      "report_family": "disaggregated"
     }
   ],
   "prices": [
-    {
-      "timestamp": 1482210000,
-      "close": 1005.25
-    },
-    {
-      "timestamp": 1482296400,
-      "close": 1006.75
-    },
-    {
-      "timestamp": 1482382800,
-      "close": 994.5
-    },
-    {
-      "timestamp": 1482469200,
-      "close": 989.0
-    },
     {
       "timestamp": 1482814800,
       "close": 1014.75
@@ -26150,7 +26149,23 @@
     },
     {
       "timestamp": 1797570000,
-      "close": 1269.0
+      "close": 1271.25
+    },
+    {
+      "timestamp": 1797829200,
+      "close": 1295.25
+    },
+    {
+      "timestamp": 1797915600,
+      "close": 1267.5
+    },
+    {
+      "timestamp": 1798002000,
+      "close": 1284.75
+    },
+    {
+      "timestamp": 1798122600,
+      "close": 1279.0
     }
   ]
 }

@@ -7,10 +7,10 @@
     "source_url": "https://publicreporting.cftc.gov/resource/kh3c-gbw2.json",
     "price_symbol": "CL=F",
     "price_label": "WTI Futures",
-    "record_count": 1072,
+    "record_count": 1073,
     "history_first_date": "2006-06-13",
-    "history_last_date": "2026-12-16",
-    "lookback_weeks": 1072,
+    "history_last_date": "2026-12-21",
+    "lookback_weeks": 1073,
     "cot_source": "data-core"
   },
   "cot": [
@@ -16093,25 +16093,24 @@
       "tertiary_short": 659375.0,
       "tertiary_net": -520725.0,
       "report_family": "disaggregated"
+    },
+    {
+      "date": "2026-12-21",
+      "market_name": "WTI-PHYSICAL - NEW YORK MERCANTILE EXCHANGE",
+      "open_interest": 2277455.0,
+      "primary_long": 146366.0,
+      "primary_short": 95700.0,
+      "primary_net": 50666.0,
+      "secondary_long": 659723.0,
+      "secondary_short": 267818.0,
+      "secondary_net": 391905.0,
+      "tertiary_long": 143667.0,
+      "tertiary_short": 669236.0,
+      "tertiary_net": -525569.0,
+      "report_family": "disaggregated"
     }
   ],
   "prices": [
-    {
-      "timestamp": 1482210000,
-      "close": 52.22999954223633
-    },
-    {
-      "timestamp": 1482296400,
-      "close": 52.4900016784668
-    },
-    {
-      "timestamp": 1482382800,
-      "close": 52.95000076293945
-    },
-    {
-      "timestamp": 1482469200,
-      "close": 53.02000045776367
-    },
     {
       "timestamp": 1482814800,
       "close": 53.900001525878906
@@ -26154,7 +26153,23 @@
     },
     {
       "timestamp": 1797570000,
-      "close": 80.69000244140625
+      "close": 81.25
+    },
+    {
+      "timestamp": 1797829200,
+      "close": 81.94000244140625
+    },
+    {
+      "timestamp": 1797915600,
+      "close": 84.33999633789062
+    },
+    {
+      "timestamp": 1798002000,
+      "close": 81.29000091552734
+    },
+    {
+      "timestamp": 1798122600,
+      "close": 80.93000030517578
     }
   ]
 }

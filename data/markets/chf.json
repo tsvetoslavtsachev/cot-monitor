@@ -7,10 +7,10 @@
     "source_url": "https://publicreporting.cftc.gov/resource/gpe5-46if.json",
     "price_symbol": "6S=F",
     "price_label": "CHF/USD",
-    "record_count": 1072,
+    "record_count": 1073,
     "history_first_date": "2006-06-13",
-    "history_last_date": "2026-12-16",
-    "lookback_weeks": 1072,
+    "history_last_date": "2026-12-21",
+    "lookback_weeks": 1073,
     "cot_source": "data-core"
   },
   "cot": [
@@ -16093,25 +16093,24 @@
       "tertiary_short": 11694.0,
       "tertiary_net": 50099.0,
       "report_family": "tff"
+    },
+    {
+      "date": "2026-12-21",
+      "market_name": "SWISS FRANC - CHICAGO MERCANTILE EXCHANGE",
+      "open_interest": 101003.0,
+      "primary_long": 9664.0,
+      "primary_short": 22839.0,
+      "primary_net": -13175.0,
+      "secondary_long": 5702.0,
+      "secondary_short": 34794.0,
+      "secondary_net": -29092.0,
+      "tertiary_long": 64250.0,
+      "tertiary_short": 10562.0,
+      "tertiary_net": 53688.0,
+      "report_family": "tff"
     }
   ],
   "prices": [
-    {
-      "timestamp": 1482210000,
-      "close": 0.9776999950408936
-    },
-    {
-      "timestamp": 1482296400,
-      "close": 0.9797999858856201
-    },
-    {
-      "timestamp": 1482382800,
-      "close": 0.9799000024795532
-    },
-    {
-      "timestamp": 1482469200,
-      "close": 0.978600025177002
-    },
     {
       "timestamp": 1482814800,
       "close": 0.9779999852180481
@@ -26159,6 +26158,22 @@
     {
       "timestamp": 1797570000,
       "close": 1.1643500328063965
+    },
+    {
+      "timestamp": 1797829200,
+      "close": 1.1671500205993652
+    },
+    {
+      "timestamp": 1797915600,
+      "close": 1.1684000492095947
+    },
+    {
+      "timestamp": 1798002000,
+      "close": 1.1665500402450562
+    },
+    {
+      "timestamp": 1798122600,
+      "close": 1.1716500520706177
     }
   ]
 }

@@ -7,10 +7,10 @@
     "source_url": "https://publicreporting.cftc.gov/resource/gpe5-46if.json",
     "price_symbol": "EURUSD=X",
     "price_label": "EUR/USD",
-    "record_count": 1072,
+    "record_count": 1073,
     "history_first_date": "2006-06-13",
-    "history_last_date": "2026-12-16",
-    "lookback_weeks": 1072,
+    "history_last_date": "2026-12-21",
+    "lookback_weeks": 1073,
     "cot_source": "data-core"
   },
   "cot": [
@@ -16093,29 +16093,24 @@
       "tertiary_short": 245112.0,
       "tertiary_net": -190456.0,
       "report_family": "tff"
+    },
+    {
+      "date": "2026-12-21",
+      "market_name": "EURO FX - CHICAGO MERCANTILE EXCHANGE",
+      "open_interest": 849851.0,
+      "primary_long": 111727.0,
+      "primary_short": 191852.0,
+      "primary_net": -80125.0,
+      "secondary_long": 487506.0,
+      "secondary_short": 240383.0,
+      "secondary_net": 247123.0,
+      "tertiary_long": 54630.0,
+      "tertiary_short": 250267.0,
+      "tertiary_net": -195637.0,
+      "report_family": "tff"
     }
   ],
   "prices": [
-    {
-      "timestamp": 1482105600,
-      "close": 1.040474534034729
-    },
-    {
-      "timestamp": 1482192000,
-      "close": 1.0393929481506348
-    },
-    {
-      "timestamp": 1482278400,
-      "close": 1.0427528619766235
-    },
-    {
-      "timestamp": 1482364800,
-      "close": 1.0439503192901611
-    },
-    {
-      "timestamp": 1482451200,
-      "close": 1.0455876588821411
-    },
     {
       "timestamp": 1482710400,
       "close": 1.0455766916275024
@@ -23606,23 +23601,23 @@
     },
     {
       "timestamp": 1709510400,
-      "close": 1.0857763290405273
+      "close": 1.0855170488357544
     },
     {
       "timestamp": 1709596800,
-      "close": 1.085894227027893
+      "close": 1.0855995416641235
     },
     {
       "timestamp": 1709683200,
-      "close": 1.090274691581726
+      "close": 1.089953899383545
     },
     {
       "timestamp": 1709769600,
-      "close": 1.0952903032302856
+      "close": 1.0950144529342651
     },
     {
       "timestamp": 1709856000,
-      "close": 1.0942115783691406
+      "close": 1.0942955017089844
     },
     {
       "timestamp": 1710115200,
@@ -26062,15 +26057,7 @@
     },
     {
       "timestamp": 1783641600,
-      "close": 1.1419435739517212
-    },
-    {
-      "timestamp": 1783900800,
-      "close": 1.1384334564208984
-    },
-    {
-      "timestamp": 1783987200,
-      "close": 1.1424654722213745
+      "close": 1.1423349380493164
     },
     {
       "timestamp": 1784073600,
@@ -26522,7 +26509,27 @@
     },
     {
       "timestamp": 1797552000,
-      "close": 1.066894292831421
+      "close": 1.067121982574463
+    },
+    {
+      "timestamp": 1797811200,
+      "close": 1.070778489112854
+    },
+    {
+      "timestamp": 1797897600,
+      "close": 1.0706638097763062
+    },
+    {
+      "timestamp": 1797984000,
+      "close": 1.0676915645599365
+    },
+    {
+      "timestamp": 1798070400,
+      "close": 1.0699764490127563
+    },
+    {
+      "timestamp": 1798156800,
+      "close": 1.0704345703125
     }
   ]
 }
