@@ -7,10 +7,10 @@
     "source_url": "https://publicreporting.cftc.gov/resource/kh3c-gbw2.json",
     "price_symbol": "ZC=F",
     "price_label": "Corn Futures",
-    "record_count": 1073,
+    "record_count": 1074,
     "history_first_date": "2006-06-13",
-    "history_last_date": "2026-12-21",
-    "lookback_weeks": 1073,
+    "history_last_date": "2026-12-28",
+    "lookback_weeks": 1074,
     "cot_source": "data-core"
   },
   "cot": [
@@ -16108,25 +16108,24 @@
       "tertiary_short": 14553.0,
       "tertiary_net": 299766.0,
       "report_family": "disaggregated"
+    },
+    {
+      "date": "2026-12-28",
+      "market_name": "CORN - CHICAGO BOARD OF TRADE",
+      "open_interest": 2304270.0,
+      "primary_long": 182119.0,
+      "primary_short": 449707.0,
+      "primary_net": -267588.0,
+      "secondary_long": 620859.0,
+      "secondary_short": 732940.0,
+      "secondary_net": -112081.0,
+      "tertiary_long": 314234.0,
+      "tertiary_short": 14269.0,
+      "tertiary_net": 299965.0,
+      "report_family": "disaggregated"
     }
   ],
   "prices": [
-    {
-      "timestamp": 1482814800,
-      "close": 355.0
-    },
-    {
-      "timestamp": 1482901200,
-      "close": 348.25
-    },
-    {
-      "timestamp": 1482987600,
-      "close": 349.75
-    },
-    {
-      "timestamp": 1483074000,
-      "close": 352.0
-    },
     {
       "timestamp": 1483419600,
       "close": 355.75
@@ -26158,6 +26157,22 @@
     {
       "timestamp": 1798122600,
       "close": 445.75
+    },
+    {
+      "timestamp": 1798434000,
+      "close": 437.5
+    },
+    {
+      "timestamp": 1798520400,
+      "close": 445.75
+    },
+    {
+      "timestamp": 1798606800,
+      "close": 444.0
+    },
+    {
+      "timestamp": 1798693200,
+      "close": 442.0
     }
   ]
 }

@@ -7,10 +7,10 @@
     "source_url": "https://publicreporting.cftc.gov/resource/gpe5-46if.json",
     "price_symbol": "EURUSD=X",
     "price_label": "EUR/USD",
-    "record_count": 1073,
+    "record_count": 1074,
     "history_first_date": "2006-06-13",
-    "history_last_date": "2026-12-21",
-    "lookback_weeks": 1073,
+    "history_last_date": "2026-12-28",
+    "lookback_weeks": 1074,
     "cot_source": "data-core"
   },
   "cot": [
@@ -16108,29 +16108,24 @@
       "tertiary_short": 250267.0,
       "tertiary_net": -195637.0,
       "report_family": "tff"
+    },
+    {
+      "date": "2026-12-28",
+      "market_name": "EURO FX - CHICAGO MERCANTILE EXCHANGE",
+      "open_interest": 858051.0,
+      "primary_long": 115193.0,
+      "primary_short": 199547.0,
+      "primary_net": -84354.0,
+      "secondary_long": 487188.0,
+      "secondary_short": 248216.0,
+      "secondary_net": 238972.0,
+      "tertiary_long": 57209.0,
+      "tertiary_short": 240670.0,
+      "tertiary_net": -183461.0,
+      "report_family": "tff"
     }
   ],
   "prices": [
-    {
-      "timestamp": 1482710400,
-      "close": 1.0455766916275024
-    },
-    {
-      "timestamp": 1482796800,
-      "close": 1.0462440252304077
-    },
-    {
-      "timestamp": 1482883200,
-      "close": 1.041775107383728
-    },
-    {
-      "timestamp": 1482969600,
-      "close": 1.0569037199020386
-    },
-    {
-      "timestamp": 1483056000,
-      "close": 1.0530749559402466
-    },
     {
       "timestamp": 1483315200,
       "close": 1.0459157228469849
@@ -23621,23 +23616,23 @@
     },
     {
       "timestamp": 1710115200,
-      "close": 1.0933741331100464
+      "close": 1.093135118484497
     },
     {
       "timestamp": 1710201600,
-      "close": 1.0930156707763672
+      "close": 1.0927767753601074
     },
     {
       "timestamp": 1710288000,
-      "close": 1.095650315284729
+      "close": 1.0955302715301514
     },
     {
       "timestamp": 1710374400,
-      "close": 1.0886130332946777
+      "close": 1.0883406400680542
     },
     {
       "timestamp": 1710460800,
-      "close": 1.089561939239502
+      "close": 1.0882576704025269
     },
     {
       "timestamp": 1710720000,
@@ -26538,6 +26533,26 @@
     {
       "timestamp": 1798156800,
       "close": 1.0704345703125
+    },
+    {
+      "timestamp": 1798416000,
+      "close": 1.067463755607605
+    },
+    {
+      "timestamp": 1798502400,
+      "close": 1.0630381107330322
+    },
+    {
+      "timestamp": 1798588800,
+      "close": 1.0599957704544067
+    },
+    {
+      "timestamp": 1798675200,
+      "close": 1.0539628267288208
+    },
+    {
+      "timestamp": 1798761600,
+      "close": 1.0544073581695557
     }
   ]
 }

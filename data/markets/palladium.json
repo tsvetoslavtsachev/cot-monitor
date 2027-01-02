@@ -7,10 +7,10 @@
     "source_url": "https://publicreporting.cftc.gov/resource/kh3c-gbw2.json",
     "price_symbol": "PA=F",
     "price_label": "Palladium Futures",
-    "record_count": 1073,
+    "record_count": 1074,
     "history_first_date": "2006-06-13",
-    "history_last_date": "2026-12-21",
-    "lookback_weeks": 1073,
+    "history_last_date": "2026-12-28",
+    "lookback_weeks": 1074,
     "cot_source": "data-core"
   },
   "cot": [
@@ -16108,25 +16108,24 @@
       "tertiary_short": 631.0,
       "tertiary_net": 9781.0,
       "report_family": "disaggregated"
+    },
+    {
+      "date": "2026-12-28",
+      "market_name": "PALLADIUM - NEW YORK MERCANTILE EXCHANGE",
+      "open_interest": 30059.0,
+      "primary_long": 5673.0,
+      "primary_short": 22242.0,
+      "primary_net": -16569.0,
+      "secondary_long": 3815.0,
+      "secondary_short": 1213.0,
+      "secondary_net": 2602.0,
+      "tertiary_long": 10583.0,
+      "tertiary_short": 628.0,
+      "tertiary_net": 9955.0,
+      "report_family": "disaggregated"
     }
   ],
   "prices": [
-    {
-      "timestamp": 1482814800,
-      "close": 674.2999877929688
-    },
-    {
-      "timestamp": 1482901200,
-      "close": 667.3499755859375
-    },
-    {
-      "timestamp": 1482987600,
-      "close": 675.0499877929688
-    },
-    {
-      "timestamp": 1483074000,
-      "close": 682.6500244140625
-    },
     {
       "timestamp": 1483419600,
       "close": 709.2999877929688
@@ -26162,6 +26161,22 @@
     {
       "timestamp": 1798122600,
       "close": 920.5999755859375
+    },
+    {
+      "timestamp": 1798434000,
+      "close": 910.5
+    },
+    {
+      "timestamp": 1798520400,
+      "close": 913.0
+    },
+    {
+      "timestamp": 1798606800,
+      "close": 885.2999877929688
+    },
+    {
+      "timestamp": 1798693200,
+      "close": 945.4000244140625
     }
   ]
 }

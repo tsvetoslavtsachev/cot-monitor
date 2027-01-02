@@ -7,10 +7,10 @@
     "source_url": "https://publicreporting.cftc.gov/resource/gpe5-46if.json",
     "price_symbol": "DX-Y.NYB",
     "price_label": "DXY",
-    "record_count": 1073,
+    "record_count": 1074,
     "history_first_date": "2006-06-13",
-    "history_last_date": "2026-12-21",
-    "lookback_weeks": 1073,
+    "history_last_date": "2026-12-28",
+    "lookback_weeks": 1074,
     "cot_source": "data-core"
   },
   "cot": [
@@ -16108,25 +16108,24 @@
       "tertiary_short": 31390.0,
       "tertiary_net": -26165.0,
       "report_family": "tff"
+    },
+    {
+      "date": "2026-12-28",
+      "market_name": "USD INDEX - ICE FUTURES U.S.",
+      "open_interest": 49537.0,
+      "primary_long": 15431.0,
+      "primary_short": 10546.0,
+      "primary_net": 4885.0,
+      "secondary_long": 21384.0,
+      "secondary_short": 2161.0,
+      "secondary_net": 19223.0,
+      "tertiary_long": 5172.0,
+      "tertiary_short": 31328.0,
+      "tertiary_net": -26156.0,
+      "report_family": "tff"
     }
   ],
   "prices": [
-    {
-      "timestamp": 1482814800,
-      "close": 103.0199966430664
-    },
-    {
-      "timestamp": 1482901200,
-      "close": 103.26000213623047
-    },
-    {
-      "timestamp": 1482987600,
-      "close": 102.68000030517578
-    },
-    {
-      "timestamp": 1483074000,
-      "close": 102.38999938964844
-    },
     {
       "timestamp": 1483419600,
       "close": 103.20999908447266
@@ -26170,6 +26169,22 @@
     {
       "timestamp": 1798122600,
       "close": 106.05999755859375
+    },
+    {
+      "timestamp": 1798434000,
+      "close": 106.4000015258789
+    },
+    {
+      "timestamp": 1798520400,
+      "close": 106.80999755859375
+    },
+    {
+      "timestamp": 1798606800,
+      "close": 107.0
+    },
+    {
+      "timestamp": 1798693200,
+      "close": 107.44000244140625
     }
   ]
 }

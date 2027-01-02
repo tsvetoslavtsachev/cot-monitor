@@ -7,10 +7,10 @@
     "source_url": "https://publicreporting.cftc.gov/resource/gpe5-46if.json",
     "price_symbol": "6A=F",
     "price_label": "AUD/USD",
-    "record_count": 1073,
+    "record_count": 1074,
     "history_first_date": "2006-06-13",
-    "history_last_date": "2026-12-21",
-    "lookback_weeks": 1073,
+    "history_last_date": "2026-12-28",
+    "lookback_weeks": 1074,
     "cot_source": "data-core"
   },
   "cot": [
@@ -16108,25 +16108,24 @@
       "tertiary_short": 76260.0,
       "tertiary_net": 63483.0,
       "report_family": "tff"
+    },
+    {
+      "date": "2026-12-28",
+      "market_name": "AUSTRALIAN DOLLAR - CHICAGO MERCANTILE EXCHANGE",
+      "open_interest": 296003.0,
+      "primary_long": 67762.0,
+      "primary_short": 45148.0,
+      "primary_net": 22614.0,
+      "secondary_long": 57506.0,
+      "secondary_short": 141108.0,
+      "secondary_net": -83602.0,
+      "tertiary_long": 139856.0,
+      "tertiary_short": 70676.0,
+      "tertiary_net": 69180.0,
+      "report_family": "tff"
     }
   ],
   "prices": [
-    {
-      "timestamp": 1482814800,
-      "close": 0.717199981212616
-    },
-    {
-      "timestamp": 1482901200,
-      "close": 0.7171000242233276
-    },
-    {
-      "timestamp": 1482987600,
-      "close": 0.7195000052452087
-    },
-    {
-      "timestamp": 1483074000,
-      "close": 0.7202000021934509
-    },
     {
       "timestamp": 1483419600,
       "close": 0.72079998254776
@@ -26174,6 +26173,22 @@
     {
       "timestamp": 1798122600,
       "close": 0.6517000198364258
+    },
+    {
+      "timestamp": 1798434000,
+      "close": 0.6507999897003174
+    },
+    {
+      "timestamp": 1798520400,
+      "close": 0.6492999792098999
+    },
+    {
+      "timestamp": 1798606800,
+      "close": 0.6467499732971191
+    },
+    {
+      "timestamp": 1798693200,
+      "close": 0.6474499702453613
     }
   ]
 }

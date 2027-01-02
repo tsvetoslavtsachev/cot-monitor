@@ -7,10 +7,10 @@
     "source_url": "https://publicreporting.cftc.gov/resource/kh3c-gbw2.json",
     "price_symbol": "RB=F",
     "price_label": "RBOB Futures",
-    "record_count": 1073,
+    "record_count": 1074,
     "history_first_date": "2006-06-13",
-    "history_last_date": "2026-12-21",
-    "lookback_weeks": 1073,
+    "history_last_date": "2026-12-28",
+    "lookback_weeks": 1074,
     "cot_source": "data-core"
   },
   "cot": [
@@ -16108,25 +16108,24 @@
       "tertiary_short": 41340.0,
       "tertiary_net": 1996.0,
       "report_family": "disaggregated"
+    },
+    {
+      "date": "2026-12-28",
+      "market_name": "GASOLINE RBOB - NEW YORK MERCANTILE EXCHANGE",
+      "open_interest": 345040.0,
+      "primary_long": 97601.0,
+      "primary_short": 12190.0,
+      "primary_net": 85411.0,
+      "secondary_long": 78677.0,
+      "secondary_short": 165731.0,
+      "secondary_net": -87054.0,
+      "tertiary_long": 42659.0,
+      "tertiary_short": 40311.0,
+      "tertiary_net": 2348.0,
+      "report_family": "disaggregated"
     }
   ],
   "prices": [
-    {
-      "timestamp": 1482814800,
-      "close": 1.6527999639511108
-    },
-    {
-      "timestamp": 1482901200,
-      "close": 1.6746000051498413
-    },
-    {
-      "timestamp": 1482987600,
-      "close": 1.6820000410079956
-    },
-    {
-      "timestamp": 1483074000,
-      "close": 1.6650999784469604
-    },
     {
       "timestamp": 1483419600,
       "close": 1.6217999458312988
@@ -26174,6 +26173,22 @@
     {
       "timestamp": 1798122600,
       "close": 2.4179999828338623
+    },
+    {
+      "timestamp": 1798434000,
+      "close": 2.416800022125244
+    },
+    {
+      "timestamp": 1798520400,
+      "close": 2.4193999767303467
+    },
+    {
+      "timestamp": 1798606800,
+      "close": 2.3984999656677246
+    },
+    {
+      "timestamp": 1798693200,
+      "close": 2.4995999336242676
     }
   ]
 }

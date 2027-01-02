@@ -7,10 +7,10 @@
     "source_url": "https://publicreporting.cftc.gov/resource/kh3c-gbw2.json",
     "price_symbol": "KC=F",
     "price_label": "Coffee Futures",
-    "record_count": 1073,
+    "record_count": 1074,
     "history_first_date": "2006-06-13",
-    "history_last_date": "2026-12-21",
-    "lookback_weeks": 1073,
+    "history_last_date": "2026-12-28",
+    "lookback_weeks": 1074,
     "cot_source": "data-core"
   },
   "cot": [
@@ -16108,25 +16108,24 @@
       "tertiary_short": 18663.0,
       "tertiary_net": 8658.0,
       "report_family": "disaggregated"
+    },
+    {
+      "date": "2026-12-28",
+      "market_name": "COFFEE C - ICE FUTURES U.S.",
+      "open_interest": 175601.0,
+      "primary_long": 26428.0,
+      "primary_short": 20758.0,
+      "primary_net": 5670.0,
+      "secondary_long": 34649.0,
+      "secondary_short": 54916.0,
+      "secondary_net": -20267.0,
+      "tertiary_long": 27355.0,
+      "tertiary_short": 19156.0,
+      "tertiary_net": 8199.0,
+      "report_family": "disaggregated"
     }
   ],
   "prices": [
-    {
-      "timestamp": 1482814800,
-      "close": 134.1999969482422
-    },
-    {
-      "timestamp": 1482901200,
-      "close": 133.5
-    },
-    {
-      "timestamp": 1482987600,
-      "close": 135.4499969482422
-    },
-    {
-      "timestamp": 1483074000,
-      "close": 137.0500030517578
-    },
     {
       "timestamp": 1483419600,
       "close": 137.39999389648438
@@ -26174,6 +26173,22 @@
     {
       "timestamp": 1798122600,
       "close": 293.1499938964844
+    },
+    {
+      "timestamp": 1798434000,
+      "close": 287.79998779296875
+    },
+    {
+      "timestamp": 1798520400,
+      "close": 282.8500061035156
+    },
+    {
+      "timestamp": 1798606800,
+      "close": 283.75
+    },
+    {
+      "timestamp": 1798693200,
+      "close": 282.0
     }
   ]
 }

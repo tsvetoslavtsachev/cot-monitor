@@ -7,10 +7,10 @@
     "source_url": "https://publicreporting.cftc.gov/resource/gpe5-46if.json",
     "price_symbol": "ES=F",
     "price_label": "S&P 500",
-    "record_count": 1073,
+    "record_count": 1074,
     "history_first_date": "2006-06-13",
-    "history_last_date": "2026-12-21",
-    "lookback_weeks": 1073,
+    "history_last_date": "2026-12-28",
+    "lookback_weeks": 1074,
     "cot_source": "data-core"
   },
   "cot": [
@@ -16108,25 +16108,24 @@
       "tertiary_short": 786157.0,
       "tertiary_net": -632582.0,
       "report_family": "tff"
+    },
+    {
+      "date": "2026-12-28",
+      "market_name": "E-MINI S&P 500 - CHICAGO MERCANTILE EXCHANGE",
+      "open_interest": 1874501.0,
+      "primary_long": 122685.0,
+      "primary_short": 558609.0,
+      "primary_net": -435924.0,
+      "secondary_long": 1137376.0,
+      "secondary_short": 198185.0,
+      "secondary_net": 939191.0,
+      "tertiary_long": 136744.0,
+      "tertiary_short": 760878.0,
+      "tertiary_net": -624134.0,
+      "report_family": "tff"
     }
   ],
   "prices": [
-    {
-      "timestamp": 1482814800,
-      "close": 2261.0
-    },
-    {
-      "timestamp": 1482901200,
-      "close": 2245.25
-    },
-    {
-      "timestamp": 1482987600,
-      "close": 2245.0
-    },
-    {
-      "timestamp": 1483074000,
-      "close": 2236.25
-    },
     {
       "timestamp": 1483419600,
       "close": 2252.5
@@ -26174,6 +26173,22 @@
     {
       "timestamp": 1798122600,
       "close": 7494.25
+    },
+    {
+      "timestamp": 1798434000,
+      "close": 7480.25
+    },
+    {
+      "timestamp": 1798520400,
+      "close": 7455.0
+    },
+    {
+      "timestamp": 1798606800,
+      "close": 7391.5
+    },
+    {
+      "timestamp": 1798693200,
+      "close": 7315.5
     }
   ]
 }

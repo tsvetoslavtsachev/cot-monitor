@@ -7,10 +7,10 @@
     "source_url": "https://publicreporting.cftc.gov/resource/gpe5-46if.json",
     "price_symbol": "ZB=F",
     "price_label": "US 30Y Bond",
-    "record_count": 1073,
+    "record_count": 1074,
     "history_first_date": "2006-06-13",
-    "history_last_date": "2026-12-21",
-    "lookback_weeks": 1073,
+    "history_last_date": "2026-12-28",
+    "lookback_weeks": 1074,
     "cot_source": "data-core"
   },
   "cot": [
@@ -16108,25 +16108,24 @@
       "tertiary_short": 241207.0,
       "tertiary_net": -182730.0,
       "report_family": "tff"
+    },
+    {
+      "date": "2026-12-28",
+      "market_name": "UST BOND - CHICAGO BOARD OF TRADE",
+      "open_interest": 1904859.0,
+      "primary_long": 255588.0,
+      "primary_short": 387177.0,
+      "primary_net": -131589.0,
+      "secondary_long": 1041261.0,
+      "secondary_short": 782029.0,
+      "secondary_net": 259232.0,
+      "tertiary_long": 53535.0,
+      "tertiary_short": 214694.0,
+      "tertiary_net": -161159.0,
+      "report_family": "tff"
     }
   ],
   "prices": [
-    {
-      "timestamp": 1482814800,
-      "close": 148.5625
-    },
-    {
-      "timestamp": 1482901200,
-      "close": 149.71875
-    },
-    {
-      "timestamp": 1482987600,
-      "close": 149.90625
-    },
-    {
-      "timestamp": 1483074000,
-      "close": 150.65625
-    },
     {
       "timestamp": 1483419600,
       "close": 150.5625
@@ -26174,6 +26173,22 @@
     {
       "timestamp": 1798122600,
       "close": 105.71875
+    },
+    {
+      "timestamp": 1798434000,
+      "close": 105.6875
+    },
+    {
+      "timestamp": 1798520400,
+      "close": 105.34375
+    },
+    {
+      "timestamp": 1798606800,
+      "close": 105.28125
+    },
+    {
+      "timestamp": 1798693200,
+      "close": 103.59375
     }
   ]
 }

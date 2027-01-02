@@ -7,10 +7,10 @@
     "source_url": "https://publicreporting.cftc.gov/resource/gpe5-46if.json",
     "price_symbol": "6C=F",
     "price_label": "CAD/USD",
-    "record_count": 1073,
+    "record_count": 1074,
     "history_first_date": "2006-06-13",
-    "history_last_date": "2026-12-21",
-    "lookback_weeks": 1073,
+    "history_last_date": "2026-12-28",
+    "lookback_weeks": 1074,
     "cot_source": "data-core"
   },
   "cot": [
@@ -16108,25 +16108,24 @@
       "tertiary_short": 2825.0,
       "tertiary_net": 146860.0,
       "report_family": "tff"
+    },
+    {
+      "date": "2026-12-28",
+      "market_name": "CANADIAN DOLLAR - CHICAGO MERCANTILE EXCHANGE",
+      "open_interest": 321632.0,
+      "primary_long": 53299.0,
+      "primary_short": 111519.0,
+      "primary_net": -58220.0,
+      "secondary_long": 41489.0,
+      "secondary_short": 140136.0,
+      "secondary_net": -98647.0,
+      "tertiary_long": 155205.0,
+      "tertiary_short": 2688.0,
+      "tertiary_net": 152517.0,
+      "report_family": "tff"
     }
   ],
   "prices": [
-    {
-      "timestamp": 1482814800,
-      "close": 0.7376000285148621
-    },
-    {
-      "timestamp": 1482901200,
-      "close": 0.7384499907493591
-    },
-    {
-      "timestamp": 1482987600,
-      "close": 0.7417500019073486
-    },
-    {
-      "timestamp": 1483074000,
-      "close": 0.7441499829292297
-    },
     {
       "timestamp": 1483419600,
       "close": 0.7452499866485596
@@ -26170,6 +26169,22 @@
     {
       "timestamp": 1798122600,
       "close": 0.6978999972343445
+    },
+    {
+      "timestamp": 1798434000,
+      "close": 0.6973000168800354
+    },
+    {
+      "timestamp": 1798520400,
+      "close": 0.694599986076355
+    },
+    {
+      "timestamp": 1798606800,
+      "close": 0.6935499906539917
+    },
+    {
+      "timestamp": 1798693200,
+      "close": 0.6919500231742859
     }
   ]
 }

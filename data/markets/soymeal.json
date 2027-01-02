@@ -7,10 +7,10 @@
     "source_url": "https://publicreporting.cftc.gov/resource/kh3c-gbw2.json",
     "price_symbol": "ZM=F",
     "price_label": "Soybean Meal Futures",
-    "record_count": 1073,
+    "record_count": 1074,
     "history_first_date": "2006-06-13",
-    "history_last_date": "2026-12-21",
-    "lookback_weeks": 1073,
+    "history_last_date": "2026-12-28",
+    "lookback_weeks": 1074,
     "cot_source": "data-core"
   },
   "cot": [
@@ -16108,25 +16108,24 @@
       "tertiary_short": 18684.0,
       "tertiary_net": 90307.0,
       "report_family": "disaggregated"
+    },
+    {
+      "date": "2026-12-28",
+      "market_name": "SOYBEAN MEAL - CHICAGO BOARD OF TRADE",
+      "open_interest": 558907.0,
+      "primary_long": 132927.0,
+      "primary_short": 25472.0,
+      "primary_net": 107455.0,
+      "secondary_long": 89569.0,
+      "secondary_short": 326263.0,
+      "secondary_net": -236694.0,
+      "tertiary_long": 110136.0,
+      "tertiary_short": 17129.0,
+      "tertiary_net": 93007.0,
+      "report_family": "disaggregated"
     }
   ],
   "prices": [
-    {
-      "timestamp": 1482814800,
-      "close": 317.79998779296875
-    },
-    {
-      "timestamp": 1482901200,
-      "close": 316.20001220703125
-    },
-    {
-      "timestamp": 1482987600,
-      "close": 314.79998779296875
-    },
-    {
-      "timestamp": 1483074000,
-      "close": 312.8999938964844
-    },
     {
       "timestamp": 1483419600,
       "close": 308.29998779296875
@@ -26166,6 +26165,22 @@
     {
       "timestamp": 1798122600,
       "close": 343.20001220703125
+    },
+    {
+      "timestamp": 1798434000,
+      "close": 334.1000061035156
+    },
+    {
+      "timestamp": 1798520400,
+      "close": 337.1000061035156
+    },
+    {
+      "timestamp": 1798606800,
+      "close": 341.70001220703125
+    },
+    {
+      "timestamp": 1798693200,
+      "close": 341.0
     }
   ]
 }

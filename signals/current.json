@@ -1,10 +1,10 @@
 {
   "module": "cot-cta",
   "schema_version": "0.1",
-  "as_of": "2026-12-21",
-  "generated_at": "2026-12-26T13:30:04.287551Z",
-  "state": "Divergence",
-  "score": 0.0211,
+  "as_of": "2026-12-28",
+  "generated_at": "2027-01-02T06:05:12.969415Z",
+  "state": "Crowded Short",
+  "score": 0.0621,
   "scale": [
     -1,
     1
@@ -12,31 +12,34 @@
   "confidence": null,
   "falsified": false,
   "persistence": null,
-  "notes": "Отчетът за 2026-12-22 още го няма; показан е последният наличен (2026-12-21). E-mini S&P 500: позициониране „Divergence“, CTA ансамбъл +0,02 (mixed / transitioning), персентил на нетната позиция 27; COT към 2026-12-21.",
+  "notes": "Отчетът за 2026-12-29 още го няма; показан е последният наличен (2026-12-28). E-mini S&P 500: позициониране „Crowded Short“, CTA ансамбъл +0,06 (mixed / transitioning), персентил на нетната позиция 13; COT към 2026-12-28.",
   "release_status": "pending",
-  "expected_cot_date": "2026-12-22",
-  "pending_reason": "отчетът за 2026-12-22 още го няма (последен наличен: 2026-12-21)",
+  "expected_cot_date": "2026-12-29",
+  "pending_reason": "отчетът за 2026-12-29 още го няма (последен наличен: 2026-12-28)",
   "source_url": "https://tsvetoslavtsachev.github.io/cot-monitor/",
   "market": "sp500",
   "title": "E-mini S&P 500",
-  "cot_date": "2026-12-21",
+  "cot_date": "2026-12-28",
   "cta_ensemble_direction": "mixed / transitioning",
-  "percentile": 26.84,
-  "zscore": -0.6475,
-  "cftc_primary_net_contracts": -376183.0,
-  "price_change_4w_pct": -0.01,
+  "percentile": 12.76,
+  "zscore": -1.0574,
+  "cftc_primary_net_contracts": -435924.0,
+  "price_change_4w_pct": 3.01,
   "crowded_longs": [
     "RBOB Gasoline",
     "Cotton"
   ],
   "crowded_shorts": [
+    "E-mini S&P 500",
+    "Palladium",
     "UST 10Y Note",
     "Platinum",
-    "Ultra UST 10Y",
     "UST 5Y Note",
+    "Wheat (SRW)",
     "Corn",
-    "Silver",
+    "Swiss Franc",
+    "Canadian Dollar",
     "WTI Crude"
   ],
-  "divergence_count": 16
+  "divergence_count": 15
 }

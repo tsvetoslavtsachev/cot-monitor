@@ -7,10 +7,10 @@
     "source_url": "https://publicreporting.cftc.gov/resource/gpe5-46if.json",
     "price_symbol": "ZN=F",
     "price_label": "US 10Y Note",
-    "record_count": 1073,
+    "record_count": 1074,
     "history_first_date": "2006-06-13",
-    "history_last_date": "2026-12-21",
-    "lookback_weeks": 1073,
+    "history_last_date": "2026-12-28",
+    "lookback_weeks": 1074,
     "cot_source": "data-core"
   },
   "cot": [
@@ -16108,25 +16108,24 @@
       "tertiary_short": 790689.0,
       "tertiary_net": -631724.0,
       "report_family": "tff"
+    },
+    {
+      "date": "2026-12-28",
+      "market_name": "UST 10Y NOTE - CHICAGO BOARD OF TRADE",
+      "open_interest": 6284659.0,
+      "primary_long": 608178.0,
+      "primary_short": 3305113.0,
+      "primary_net": -2696935.0,
+      "secondary_long": 4022120.0,
+      "secondary_short": 765362.0,
+      "secondary_net": 3256758.0,
+      "tertiary_long": 166887.0,
+      "tertiary_short": 734446.0,
+      "tertiary_net": -567559.0,
+      "report_family": "tff"
     }
   ],
   "prices": [
-    {
-      "timestamp": 1482814800,
-      "close": 123.203125
-    },
-    {
-      "timestamp": 1482901200,
-      "close": 123.640625
-    },
-    {
-      "timestamp": 1482987600,
-      "close": 123.9375
-    },
-    {
-      "timestamp": 1483074000,
-      "close": 124.28125
-    },
     {
       "timestamp": 1483419600,
       "close": 124.109375
@@ -26174,6 +26173,22 @@
     {
       "timestamp": 1798122600,
       "close": 105.890625
+    },
+    {
+      "timestamp": 1798434000,
+      "close": 105.859375
+    },
+    {
+      "timestamp": 1798520400,
+      "close": 105.703125
+    },
+    {
+      "timestamp": 1798606800,
+      "close": 105.8125
+    },
+    {
+      "timestamp": 1798693200,
+      "close": 104.859375
     }
   ]
 }

@@ -7,10 +7,10 @@
     "source_url": "https://publicreporting.cftc.gov/resource/kh3c-gbw2.json",
     "price_symbol": "GC=F",
     "price_label": "Gold Futures",
-    "record_count": 1073,
+    "record_count": 1074,
     "history_first_date": "2006-06-13",
-    "history_last_date": "2026-12-21",
-    "lookback_weeks": 1073,
+    "history_last_date": "2026-12-28",
+    "lookback_weeks": 1074,
     "cot_source": "data-core"
   },
   "cot": [
@@ -16108,25 +16108,24 @@
       "tertiary_short": 214443.0,
       "tertiary_net": -193537.0,
       "report_family": "disaggregated"
+    },
+    {
+      "date": "2026-12-28",
+      "market_name": "GOLD - COMMODITY EXCHANGE INC.",
+      "open_interest": 503501.0,
+      "primary_long": 128841.0,
+      "primary_short": 23878.0,
+      "primary_net": 104963.0,
+      "secondary_long": 20360.0,
+      "secondary_short": 19144.0,
+      "secondary_net": 1216.0,
+      "tertiary_long": 22045.0,
+      "tertiary_short": 214589.0,
+      "tertiary_net": -192544.0,
+      "report_family": "disaggregated"
     }
   ],
   "prices": [
-    {
-      "timestamp": 1482814800,
-      "close": 1137.300048828125
-    },
-    {
-      "timestamp": 1482901200,
-      "close": 1139.4000244140625
-    },
-    {
-      "timestamp": 1482987600,
-      "close": 1156.4000244140625
-    },
-    {
-      "timestamp": 1483074000,
-      "close": 1150.0
-    },
     {
       "timestamp": 1483419600,
       "close": 1160.4000244140625
@@ -26170,6 +26169,22 @@
     {
       "timestamp": 1798122600,
       "close": 3646.699951171875
+    },
+    {
+      "timestamp": 1798434000,
+      "close": 3603.10009765625
+    },
+    {
+      "timestamp": 1798520400,
+      "close": 3564.199951171875
+    },
+    {
+      "timestamp": 1798606800,
+      "close": 3533.60009765625
+    },
+    {
+      "timestamp": 1798693200,
+      "close": 3596.699951171875
     }
   ]
 }

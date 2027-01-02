@@ -7,10 +7,10 @@
     "source_url": "https://publicreporting.cftc.gov/resource/gpe5-46if.json",
     "price_symbol": "6J=F",
     "price_label": "JPY/USD",
-    "record_count": 1073,
+    "record_count": 1074,
     "history_first_date": "2006-06-13",
-    "history_last_date": "2026-12-21",
-    "lookback_weeks": 1073,
+    "history_last_date": "2026-12-28",
+    "lookback_weeks": 1074,
     "cot_source": "data-core"
   },
   "cot": [
@@ -16108,25 +16108,24 @@
       "tertiary_short": 88396.0,
       "tertiary_net": 5814.0,
       "report_family": "tff"
+    },
+    {
+      "date": "2026-12-28",
+      "market_name": "JAPANESE YEN - CHICAGO MERCANTILE EXCHANGE",
+      "open_interest": 372280.0,
+      "primary_long": 76495.0,
+      "primary_short": 117094.0,
+      "primary_net": -40599.0,
+      "secondary_long": 81636.0,
+      "secondary_short": 110965.0,
+      "secondary_net": -29329.0,
+      "tertiary_long": 107822.0,
+      "tertiary_short": 76385.0,
+      "tertiary_net": 31437.0,
+      "report_family": "tff"
     }
   ],
   "prices": [
-    {
-      "timestamp": 1482814800,
-      "close": 0.008546999655663967
-    },
-    {
-      "timestamp": 1482901200,
-      "close": 0.008566999807953835
-    },
-    {
-      "timestamp": 1482987600,
-      "close": 0.008600999601185322
-    },
-    {
-      "timestamp": 1483074000,
-      "close": 0.008596999570727348
-    },
     {
       "timestamp": 1483419600,
       "close": 0.0085249999538064
@@ -26174,6 +26173,22 @@
     {
       "timestamp": 1798122600,
       "close": 0.0061900001019239426
+    },
+    {
+      "timestamp": 1798434000,
+      "close": 0.0061599998734891415
+    },
+    {
+      "timestamp": 1798520400,
+      "close": 0.0061519998125731945
+    },
+    {
+      "timestamp": 1798606800,
+      "close": 0.006165000144392252
+    },
+    {
+      "timestamp": 1798693200,
+      "close": 0.006144999992102385
     }
   ]
 }

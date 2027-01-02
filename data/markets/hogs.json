@@ -7,10 +7,10 @@
     "source_url": "https://publicreporting.cftc.gov/resource/kh3c-gbw2.json",
     "price_symbol": "HE=F",
     "price_label": "Lean Hogs Futures",
-    "record_count": 1073,
+    "record_count": 1074,
     "history_first_date": "2006-06-13",
-    "history_last_date": "2026-12-21",
-    "lookback_weeks": 1073,
+    "history_last_date": "2026-12-28",
+    "lookback_weeks": 1074,
     "cot_source": "data-core"
   },
   "cot": [
@@ -16108,25 +16108,24 @@
       "tertiary_short": 3631.0,
       "tertiary_net": 73759.0,
       "report_family": "disaggregated"
+    },
+    {
+      "date": "2026-12-28",
+      "market_name": "LEAN HOGS - CHICAGO MERCANTILE EXCHANGE",
+      "open_interest": 446603.0,
+      "primary_long": 67744.0,
+      "primary_short": 115126.0,
+      "primary_net": -47382.0,
+      "secondary_long": 59108.0,
+      "secondary_short": 77959.0,
+      "secondary_net": -18851.0,
+      "tertiary_long": 76822.0,
+      "tertiary_short": 3295.0,
+      "tertiary_net": 73527.0,
+      "report_family": "disaggregated"
     }
   ],
   "prices": [
-    {
-      "timestamp": 1482814800,
-      "close": 64.75
-    },
-    {
-      "timestamp": 1482901200,
-      "close": 65.0999984741211
-    },
-    {
-      "timestamp": 1482987600,
-      "close": 64.6500015258789
-    },
-    {
-      "timestamp": 1483074000,
-      "close": 66.1500015258789
-    },
     {
       "timestamp": 1483419600,
       "close": 63.5
@@ -26166,6 +26165,22 @@
     {
       "timestamp": 1798122600,
       "close": 58.95000076293945
+    },
+    {
+      "timestamp": 1798434000,
+      "close": 57.29999923706055
+    },
+    {
+      "timestamp": 1798520400,
+      "close": 57.5
+    },
+    {
+      "timestamp": 1798606800,
+      "close": 56.525001525878906
+    },
+    {
+      "timestamp": 1798693200,
+      "close": 55.650001525878906
     }
   ]
 }

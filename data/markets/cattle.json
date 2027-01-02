@@ -7,10 +7,10 @@
     "source_url": "https://publicreporting.cftc.gov/resource/kh3c-gbw2.json",
     "price_symbol": "LE=F",
     "price_label": "Live Cattle Futures",
-    "record_count": 1073,
+    "record_count": 1074,
     "history_first_date": "2006-06-13",
-    "history_last_date": "2026-12-21",
-    "lookback_weeks": 1073,
+    "history_last_date": "2026-12-28",
+    "lookback_weeks": 1074,
     "cot_source": "data-core"
   },
   "cot": [
@@ -16108,25 +16108,24 @@
       "tertiary_short": 2316.0,
       "tertiary_net": 59953.0,
       "report_family": "disaggregated"
+    },
+    {
+      "date": "2026-12-28",
+      "market_name": "LIVE CATTLE - CHICAGO MERCANTILE EXCHANGE",
+      "open_interest": 393314.0,
+      "primary_long": 64845.0,
+      "primary_short": 25766.0,
+      "primary_net": 39079.0,
+      "secondary_long": 84712.0,
+      "secondary_short": 163113.0,
+      "secondary_net": -78401.0,
+      "tertiary_long": 59912.0,
+      "tertiary_short": 2046.0,
+      "tertiary_net": 57866.0,
+      "report_family": "disaggregated"
     }
   ],
   "prices": [
-    {
-      "timestamp": 1482814800,
-      "close": 114.94999694824219
-    },
-    {
-      "timestamp": 1482901200,
-      "close": 115.9749984741211
-    },
-    {
-      "timestamp": 1482987600,
-      "close": 118.69999694824219
-    },
-    {
-      "timestamp": 1483074000,
-      "close": 119.0
-    },
     {
       "timestamp": 1483419600,
       "close": 114.875
@@ -26166,6 +26165,22 @@
     {
       "timestamp": 1798122600,
       "close": 222.5749969482422
+    },
+    {
+      "timestamp": 1798434000,
+      "close": 222.97500610351562
+    },
+    {
+      "timestamp": 1798520400,
+      "close": 222.60000610351562
+    },
+    {
+      "timestamp": 1798606800,
+      "close": 222.5
+    },
+    {
+      "timestamp": 1798693200,
+      "close": 223.89999389648438
     }
   ]
 }

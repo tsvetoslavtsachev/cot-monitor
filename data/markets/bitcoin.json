@@ -7,10 +7,10 @@
     "source_url": "https://publicreporting.cftc.gov/resource/gpe5-46if.json",
     "price_symbol": "BTC-USD",
     "price_label": "BTC/USD",
-    "record_count": 456,
+    "record_count": 457,
     "history_first_date": "2018-04-10",
-    "history_last_date": "2026-12-21",
-    "lookback_weeks": 456,
+    "history_last_date": "2026-12-28",
+    "lookback_weeks": 457,
     "cot_source": "data-core"
   },
   "cot": [
@@ -6853,37 +6853,24 @@
       "tertiary_short": 1392.0,
       "tertiary_net": 3790.0,
       "report_family": "tff"
+    },
+    {
+      "date": "2026-12-28",
+      "market_name": "BITCOIN - CHICAGO MERCANTILE EXCHANGE",
+      "open_interest": 16404.0,
+      "primary_long": 4358.0,
+      "primary_short": 9203.0,
+      "primary_net": -4845.0,
+      "secondary_long": 4250.0,
+      "secondary_short": 3012.0,
+      "secondary_net": 1238.0,
+      "tertiary_long": 5559.0,
+      "tertiary_short": 1246.0,
+      "tertiary_net": 4313.0,
+      "report_family": "tff"
     }
   ],
   "prices": [
-    {
-      "timestamp": 1482710400,
-      "close": 907.6099853515625
-    },
-    {
-      "timestamp": 1482796800,
-      "close": 933.197998046875
-    },
-    {
-      "timestamp": 1482883200,
-      "close": 975.9210205078125
-    },
-    {
-      "timestamp": 1482969600,
-      "close": 973.4970092773438
-    },
-    {
-      "timestamp": 1483056000,
-      "close": 961.2379760742188
-    },
-    {
-      "timestamp": 1483142400,
-      "close": 963.7429809570312
-    },
-    {
-      "timestamp": 1483228800,
-      "close": 998.3250122070312
-    },
     {
       "timestamp": 1483315200,
       "close": 1021.75
@@ -21466,7 +21453,31 @@
     },
     {
       "timestamp": 1798243200,
-      "close": 49300.5390625
+      "close": 49297.64453125
+    },
+    {
+      "timestamp": 1798329600,
+      "close": 49236.98828125
+    },
+    {
+      "timestamp": 1798416000,
+      "close": 48965.03125
+    },
+    {
+      "timestamp": 1798502400,
+      "close": 48033.078125
+    },
+    {
+      "timestamp": 1798588800,
+      "close": 49938.203125
+    },
+    {
+      "timestamp": 1798675200,
+      "close": 49323.1875
+    },
+    {
+      "timestamp": 1798848000,
+      "close": 46823.37890625
     }
   ]
 }

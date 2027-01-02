@@ -7,10 +7,10 @@
     "source_url": "https://publicreporting.cftc.gov/resource/kh3c-gbw2.json",
     "price_symbol": "SI=F",
     "price_label": "Silver Futures",
-    "record_count": 1073,
+    "record_count": 1074,
     "history_first_date": "2006-06-13",
-    "history_last_date": "2026-12-21",
-    "lookback_weeks": 1073,
+    "history_last_date": "2026-12-28",
+    "lookback_weeks": 1074,
     "cot_source": "data-core"
   },
   "cot": [
@@ -16108,25 +16108,24 @@
       "tertiary_short": 35085.0,
       "tertiary_net": -10079.0,
       "report_family": "disaggregated"
+    },
+    {
+      "date": "2026-12-28",
+      "market_name": "SILVER - COMMODITY EXCHANGE INC.",
+      "open_interest": 133205.0,
+      "primary_long": 14564.0,
+      "primary_short": 19363.0,
+      "primary_net": -4799.0,
+      "secondary_long": 5375.0,
+      "secondary_short": 15321.0,
+      "secondary_net": -9946.0,
+      "tertiary_long": 24066.0,
+      "tertiary_short": 34609.0,
+      "tertiary_net": -10543.0,
+      "report_family": "disaggregated"
     }
   ],
   "prices": [
-    {
-      "timestamp": 1482814800,
-      "close": 15.928999900817871
-    },
-    {
-      "timestamp": 1482901200,
-      "close": 15.98799991607666
-    },
-    {
-      "timestamp": 1482987600,
-      "close": 16.163000106811523
-    },
-    {
-      "timestamp": 1483074000,
-      "close": 15.935999870300293
-    },
     {
       "timestamp": 1483419600,
       "close": 16.356000900268555
@@ -26166,6 +26165,22 @@
     {
       "timestamp": 1798122600,
       "close": 42.42399978637695
+    },
+    {
+      "timestamp": 1798434000,
+      "close": 41.553001403808594
+    },
+    {
+      "timestamp": 1798520400,
+      "close": 41.132999420166016
+    },
+    {
+      "timestamp": 1798606800,
+      "close": 40.27399826049805
+    },
+    {
+      "timestamp": 1798693200,
+      "close": 42.44200134277344
     }
   ]
 }
