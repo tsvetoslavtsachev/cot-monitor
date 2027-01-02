@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T06:05:12.969415Z",
+  "generated_at": "2027-01-02T08:42:50.723222Z",
   "latest_cot_date": "2026-12-28",
   "data_sources": {
     "cftc_cot": "CFTC Commitments of Traders (public, ~3 business day lag)",
